@@ -27,7 +27,6 @@ package de.innocept.ocpp.test;
 
 import com.sun.net.httpserver.HttpServer;
 import de.innocept.ocpp.*;
-import eu.chargetime.ocpp.*;
 import de.innocept.ocpp.feature.profile.ClientCoreProfile;
 import de.innocept.ocpp.feature.profile.Profile;
 import de.innocept.ocpp.model.Confirmation;
@@ -48,7 +47,7 @@ import org.slf4j.LoggerFactory;
 public class SOAPTestClient implements IClientAPI {
   private static final Logger logger = LoggerFactory.getLogger(SOAPTestClient.class);
   private static final String WSDL_CHARGE_POINT =
-          "de/innocept/ocpp/OCPP_ChargePointService_1.6.wsdl";
+      "de/innocept/ocpp/OCPP_ChargePointService_1.6.wsdl";
 
   private Client client;
   private SOAPCommunicator communicator;
@@ -100,7 +99,8 @@ public class SOAPTestClient implements IClientAPI {
   }
 
   @Override
-  public boolean asyncCompleteRequest(String uniqueId, Confirmation confirmation) throws UnsupportedFeatureException, OccurenceConstraintException {
+  public boolean asyncCompleteRequest(String uniqueId, Confirmation confirmation)
+      throws UnsupportedFeatureException, OccurenceConstraintException {
     return client.asyncCompleteRequest(uniqueId, confirmation);
   }
 

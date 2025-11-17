@@ -29,7 +29,6 @@ package de.innocept.ocpp.model.core;
 
 import de.innocept.ocpp.model.Validatable;
 import de.innocept.ocpp.utilities.MoreObjects;
-
 import java.time.ZonedDateTime;
 import java.util.Arrays;
 import java.util.Objects;

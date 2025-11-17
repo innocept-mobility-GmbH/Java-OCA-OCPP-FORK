@@ -26,8 +26,8 @@ package de.innocept.ocpp.model.basic.types.test;
 */
 
 import de.innocept.ocpp.PropertyConstraintException;
-import de.innocept.ocpp.utilities.TestUtilities;
 import de.innocept.ocpp.model.basic.types.SetVariableDataType;
+import de.innocept.ocpp.utilities.TestUtilities;
 import org.junit.Assert;
 import org.junit.Test;
 

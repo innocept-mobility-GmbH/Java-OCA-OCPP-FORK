@@ -31,7 +31,6 @@ import de.innocept.ocpp.PropertyConstraintException;
 import de.innocept.ocpp.model.RequestWithId;
 import de.innocept.ocpp.utilities.ModelUtil;
 import de.innocept.ocpp.utilities.MoreObjects;
-
 import java.util.Arrays;
 import javax.xml.bind.annotation.XmlElement;
 import javax.xml.bind.annotation.XmlRootElement;

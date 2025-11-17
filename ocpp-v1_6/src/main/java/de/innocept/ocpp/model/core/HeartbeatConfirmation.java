@@ -30,7 +30,6 @@ package de.innocept.ocpp.model.core;
 
 import de.innocept.ocpp.model.Confirmation;
 import de.innocept.ocpp.utilities.MoreObjects;
-
 import java.time.ZonedDateTime;
 import java.util.Objects;
 import javax.xml.bind.annotation.XmlElement;

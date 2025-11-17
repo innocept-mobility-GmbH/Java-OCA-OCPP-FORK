@@ -28,11 +28,11 @@ import de.innocept.ocpp.feature.FunctionFeature;
 import de.innocept.ocpp.feature.function.Function;
 import de.innocept.ocpp.model.Confirmation;
 import de.innocept.ocpp.model.Request;
+import de.innocept.ocpp.v201.feature.*;
 import de.innocept.ocpp.v201.feature.DataTransferFeature;
+import de.innocept.ocpp.v201.model.messages.*;
 import de.innocept.ocpp.v201.model.messages.DataTransferRequest;
-import eu.chargetime.ocpp.v201.feature.*;
-import eu.chargetime.ocpp.v201.model.messages.*;
-import eu.chargetime.ocpp.v201.model.types.*;
+import de.innocept.ocpp.v201.model.types.*;
 import java.util.ArrayList;
 import java.util.UUID;
 

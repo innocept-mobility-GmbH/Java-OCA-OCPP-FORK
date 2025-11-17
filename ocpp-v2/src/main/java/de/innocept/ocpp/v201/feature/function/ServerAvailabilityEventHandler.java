@@ -24,11 +24,11 @@
 
 package de.innocept.ocpp.v201.feature.function;
 
+import de.innocept.ocpp.v201.model.messages.*;
 import de.innocept.ocpp.v201.model.messages.NotifyEventRequest;
 import de.innocept.ocpp.v201.model.messages.NotifyEventResponse;
 import de.innocept.ocpp.v201.model.messages.StatusNotificationRequest;
 import de.innocept.ocpp.v201.model.messages.StatusNotificationResponse;
-import eu.chargetime.ocpp.v201.model.messages.*;
 import java.util.UUID;
 
 /** Call back handler for server events of the Availability functional block. */

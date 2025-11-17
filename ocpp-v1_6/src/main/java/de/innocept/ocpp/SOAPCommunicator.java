@@ -27,7 +27,6 @@ package de.innocept.ocpp;
 */
 
 import de.innocept.ocpp.model.*;
-import eu.chargetime.ocpp.model.*;
 import javax.xml.bind.*;
 import javax.xml.namespace.QName;
 import javax.xml.parsers.DocumentBuilderFactory;

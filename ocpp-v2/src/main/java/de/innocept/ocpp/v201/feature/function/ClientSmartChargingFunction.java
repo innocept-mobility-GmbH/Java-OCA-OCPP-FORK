@@ -31,9 +31,6 @@ import de.innocept.ocpp.model.Request;
 import de.innocept.ocpp.v201.feature.*;
 import de.innocept.ocpp.v201.model.messages.*;
 import de.innocept.ocpp.v201.model.types.*;
-import eu.chargetime.ocpp.v201.feature.*;
-import eu.chargetime.ocpp.v201.model.messages.*;
-import eu.chargetime.ocpp.v201.model.types.*;
 import java.time.ZonedDateTime;
 import java.util.ArrayList;
 import java.util.UUID;
@@ -106,7 +103,7 @@ public class ClientSmartChargingFunction implements Function {
    * @return an instance of {@link NotifyEVChargingNeedsRequest}
    */
   public NotifyEVChargingNeedsRequest createNotifyEVChargingNeedsRequest(
-          ChargingNeeds chargingNeeds, Integer evseId) {
+      ChargingNeeds chargingNeeds, Integer evseId) {
     return new NotifyEVChargingNeedsRequest(chargingNeeds, evseId);
   }
 
@@ -121,7 +118,7 @@ public class ClientSmartChargingFunction implements Function {
    * @return an instance of {@link NotifyEVChargingScheduleRequest}
    */
   public NotifyEVChargingScheduleRequest createNotifyEVChargingScheduleRequest(
-          ZonedDateTime timeBase, ChargingSchedule chargingSchedule, Integer evseId) {
+      ZonedDateTime timeBase, ChargingSchedule chargingSchedule, Integer evseId) {
     return new NotifyEVChargingScheduleRequest(timeBase, chargingSchedule, evseId);
   }
 

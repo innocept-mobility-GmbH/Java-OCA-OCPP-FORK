@@ -1,4 +1,4 @@
-package eu.chargetime.ocpp.jsonclientimplementation.config;
+package de.innocept.ocpp.jsonclientimplementation.config;
 
 import lombok.Getter;
 import lombok.Setter;

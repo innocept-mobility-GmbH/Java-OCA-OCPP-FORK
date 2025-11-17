@@ -5,10 +5,10 @@ import static org.hamcrest.CoreMatchers.is;
 import static org.junit.Assert.assertThat;
 import static org.mockito.Mockito.*;
 
-import de.innocept.ocpp.utilities.TestUtilities;
 import de.innocept.ocpp.model.core.ChargingRateUnitType;
 import de.innocept.ocpp.model.core.ChargingSchedule;
 import de.innocept.ocpp.model.core.ChargingSchedulePeriod;
+import de.innocept.ocpp.utilities.TestUtilities;
 import java.time.ZonedDateTime;
 import org.junit.Before;
 import org.junit.Test;
@@ -87,7 +87,8 @@ public class ChargingScheduleTest {
   public void
       setChargingSchedulePeriod_listOfChargingSchedulePeriods_chargingSchedulePeriodIsSet() {
     // Given
-    ChargingSchedulePeriod[] chargingSchedulePeriod = TestUtilities.aList(mock(ChargingSchedulePeriod.class));
+    ChargingSchedulePeriod[] chargingSchedulePeriod =
+        TestUtilities.aList(mock(ChargingSchedulePeriod.class));
 
     // When
     chargingSchedule.setChargingSchedulePeriod(chargingSchedulePeriod);

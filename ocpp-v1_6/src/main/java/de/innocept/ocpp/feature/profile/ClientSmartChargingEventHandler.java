@@ -1,7 +1,6 @@
 package de.innocept.ocpp.feature.profile;
 
 import de.innocept.ocpp.model.smartcharging.*;
-import eu.chargetime.ocpp.model.smartcharging.*;
 
 /*
  * ChargeTime.eu - Java-OCA-OCPP

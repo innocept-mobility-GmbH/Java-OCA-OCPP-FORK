@@ -31,29 +31,20 @@ SOFTWARE.
 
 import de.innocept.ocpp.*;
 import de.innocept.ocpp.feature.profile.*;
-import de.innocept.ocpp.model.core.*;
-import de.innocept.ocpp.model.firmware.*;
-import de.innocept.ocpp.model.localauthlist.*;
-import de.innocept.ocpp.model.reservation.*;
-import de.innocept.ocpp.model.securityext.*;
-import de.innocept.ocpp.model.securityext.types.*;
-import de.innocept.ocpp.model.smartcharging.*;
-import eu.chargetime.ocpp.*;
-import eu.chargetime.ocpp.feature.profile.*;
 import de.innocept.ocpp.feature.profile.securityext.ClientSecurityExtEventHandler;
 import de.innocept.ocpp.feature.profile.securityext.ClientSecurityExtProfile;
 import de.innocept.ocpp.model.Confirmation;
 import de.innocept.ocpp.model.Request;
-import eu.chargetime.ocpp.model.core.*;
-import eu.chargetime.ocpp.model.firmware.*;
-import eu.chargetime.ocpp.model.localauthlist.*;
+import de.innocept.ocpp.model.core.*;
+import de.innocept.ocpp.model.firmware.*;
+import de.innocept.ocpp.model.localauthlist.*;
 import de.innocept.ocpp.model.remotetrigger.TriggerMessageConfirmation;
 import de.innocept.ocpp.model.remotetrigger.TriggerMessageRequest;
 import de.innocept.ocpp.model.remotetrigger.TriggerMessageStatus;
-import eu.chargetime.ocpp.model.reservation.*;
-import eu.chargetime.ocpp.model.securityext.*;
-import eu.chargetime.ocpp.model.securityext.types.*;
-import eu.chargetime.ocpp.model.smartcharging.*;
+import de.innocept.ocpp.model.reservation.*;
+import de.innocept.ocpp.model.securityext.*;
+import de.innocept.ocpp.model.securityext.types.*;
+import de.innocept.ocpp.model.smartcharging.*;
 import java.net.MalformedURLException;
 import java.net.URL;
 import java.time.ZonedDateTime;
@@ -239,49 +230,58 @@ public class FakeChargePoint {
             });
 
     securityExt =
-      new ClientSecurityExtProfile(new ClientSecurityExtEventHandler() {
-        @Override
-        public CertificateSignedConfirmation handleCertificateSignedRequest(CertificateSignedRequest request) {
-          receivedRequest = request;
-          return new CertificateSignedConfirmation(CertificateSignedStatusEnumType.Accepted);
-        }
+        new ClientSecurityExtProfile(
+            new ClientSecurityExtEventHandler() {
+              @Override
+              public CertificateSignedConfirmation handleCertificateSignedRequest(
+                  CertificateSignedRequest request) {
+                receivedRequest = request;
+                return new CertificateSignedConfirmation(CertificateSignedStatusEnumType.Accepted);
+              }
 
-        @Override
-        public DeleteCertificateConfirmation handleDeleteCertificateRequest(DeleteCertificateRequest request) {
-          receivedRequest = request;
-          return new DeleteCertificateConfirmation(DeleteCertificateStatusEnumType.Accepted);
-        }
+              @Override
+              public DeleteCertificateConfirmation handleDeleteCertificateRequest(
+                  DeleteCertificateRequest request) {
+                receivedRequest = request;
+                return new DeleteCertificateConfirmation(DeleteCertificateStatusEnumType.Accepted);
+              }
 
-        @Override
-        public ExtendedTriggerMessageConfirmation handleExtendedTriggerMessageRequest(ExtendedTriggerMessageRequest request) {
-          receivedRequest = request;
-          return new ExtendedTriggerMessageConfirmation(TriggerMessageStatusEnumType.Accepted);
-        }
+              @Override
+              public ExtendedTriggerMessageConfirmation handleExtendedTriggerMessageRequest(
+                  ExtendedTriggerMessageRequest request) {
+                receivedRequest = request;
+                return new ExtendedTriggerMessageConfirmation(
+                    TriggerMessageStatusEnumType.Accepted);
+              }
 
-        @Override
-        public GetInstalledCertificateIdsConfirmation handleGetInstalledCertificateIdsRequest(GetInstalledCertificateIdsRequest request) {
-          receivedRequest = request;
-          return new GetInstalledCertificateIdsConfirmation(GetInstalledCertificateStatusEnumType.Accepted);
-        }
+              @Override
+              public GetInstalledCertificateIdsConfirmation handleGetInstalledCertificateIdsRequest(
+                  GetInstalledCertificateIdsRequest request) {
+                receivedRequest = request;
+                return new GetInstalledCertificateIdsConfirmation(
+                    GetInstalledCertificateStatusEnumType.Accepted);
+              }
 
-        @Override
-        public GetLogConfirmation handleGetLogRequest(GetLogRequest request) {
-          receivedRequest = request;
-          return new GetLogConfirmation(LogStatusEnumType.Accepted);
-        }
+              @Override
+              public GetLogConfirmation handleGetLogRequest(GetLogRequest request) {
+                receivedRequest = request;
+                return new GetLogConfirmation(LogStatusEnumType.Accepted);
+              }
 
-        @Override
-        public InstallCertificateConfirmation handleInstallCertificateRequest(InstallCertificateRequest request) {
-          receivedRequest = request;
-          return new InstallCertificateConfirmation(CertificateStatusEnumType.Accepted);
-        }
+              @Override
+              public InstallCertificateConfirmation handleInstallCertificateRequest(
+                  InstallCertificateRequest request) {
+                receivedRequest = request;
+                return new InstallCertificateConfirmation(CertificateStatusEnumType.Accepted);
+              }
 
-        @Override
-        public SignedUpdateFirmwareConfirmation handleSignedUpdateFirmwareRequest(SignedUpdateFirmwareRequest request) {
-          receivedRequest = request;
-          return new SignedUpdateFirmwareConfirmation(UpdateFirmwareStatusEnumType.Accepted);
-        }
-      });
+              @Override
+              public SignedUpdateFirmwareConfirmation handleSignedUpdateFirmwareRequest(
+                  SignedUpdateFirmwareRequest request) {
+                receivedRequest = request;
+                return new SignedUpdateFirmwareConfirmation(UpdateFirmwareStatusEnumType.Accepted);
+              }
+            });
 
     switch (type) {
       case JSON:
@@ -399,13 +399,17 @@ public class FakeChargePoint {
     send(request);
   }
 
-  public void sendLogStatusNotificationRequest(UploadLogStatusEnumType uploadLogStatusEnumType) throws Exception {
-    LogStatusNotificationRequest request = securityExt.createLogStatusNotificationRequest(uploadLogStatusEnumType);
+  public void sendLogStatusNotificationRequest(UploadLogStatusEnumType uploadLogStatusEnumType)
+      throws Exception {
+    LogStatusNotificationRequest request =
+        securityExt.createLogStatusNotificationRequest(uploadLogStatusEnumType);
     send(request);
   }
 
-  public void sendSecurityEventNotificationRequest(String type, ZonedDateTime timestamp) throws Exception {
-    SecurityEventNotificationRequest request = securityExt.createSecurityEventNotificationRequest(type, timestamp);
+  public void sendSecurityEventNotificationRequest(String type, ZonedDateTime timestamp)
+      throws Exception {
+    SecurityEventNotificationRequest request =
+        securityExt.createSecurityEventNotificationRequest(type, timestamp);
     send(request);
   }
 
@@ -414,8 +418,10 @@ public class FakeChargePoint {
     send(request);
   }
 
-  public void sendSignedFirmwareStatusNotificationRequest(FirmwareStatusEnumType status) throws Exception {
-    SignedFirmwareStatusNotificationRequest request = securityExt.createSignedFirmwareStatusNotificationRequest(status);
+  public void sendSignedFirmwareStatusNotificationRequest(FirmwareStatusEnumType status)
+      throws Exception {
+    SignedFirmwareStatusNotificationRequest request =
+        securityExt.createSignedFirmwareStatusNotificationRequest(status);
     send(request);
   }
 

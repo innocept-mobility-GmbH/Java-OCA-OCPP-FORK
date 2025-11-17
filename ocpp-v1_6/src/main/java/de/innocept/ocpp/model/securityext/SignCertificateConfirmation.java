@@ -30,18 +30,14 @@ package de.innocept.ocpp.model.securityext;
 import de.innocept.ocpp.model.Confirmation;
 import de.innocept.ocpp.model.securityext.types.GenericStatusEnumType;
 import de.innocept.ocpp.utilities.MoreObjects;
-
 import java.util.Objects;
 
 public class SignCertificateConfirmation extends Confirmation {
 
   private GenericStatusEnumType status;
 
-  /**
-   * Private default constructor for serialization purposes.
-   */
-  private SignCertificateConfirmation() {
-  }
+  /** Private default constructor for serialization purposes. */
+  private SignCertificateConfirmation() {}
 
   /**
    * Handle required fields.
@@ -91,7 +87,8 @@ public class SignCertificateConfirmation extends Confirmation {
   @Override
   public String toString() {
     return MoreObjects.toStringHelper(this)
-      .add("status", status)
-      .add("isValid", validate()).toString();
+        .add("status", status)
+        .add("isValid", validate())
+        .toString();
   }
 }

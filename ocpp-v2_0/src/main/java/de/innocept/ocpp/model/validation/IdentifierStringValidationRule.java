@@ -26,7 +26,6 @@ package de.innocept.ocpp.model.validation;
 */
 
 import de.innocept.ocpp.PropertyConstraintException;
-
 import java.util.regex.Pattern;
 
 public class IdentifierStringValidationRule implements IValidationRule {

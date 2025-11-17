@@ -31,7 +31,6 @@ import de.innocept.ocpp.model.validation.RequiredValidator;
 import de.innocept.ocpp.model.validation.Validator;
 import de.innocept.ocpp.model.validation.ValidatorBuilder;
 import de.innocept.ocpp.utilities.MoreObjects;
-
 import java.util.Objects;
 
 public class GetVariableResultType implements Validatable {

@@ -32,13 +32,9 @@ import de.innocept.ocpp.model.securityext.GetInstalledCertificateIdsConfirmation
  * GetInstalledCertificateStatusEnumType is used by {@link GetInstalledCertificateIdsConfirmation}
  */
 public enum GetInstalledCertificateStatusEnumType {
-  /**
-   * Normal successful completion (no errors).
-   */
+  /** Normal successful completion (no errors). */
   Accepted,
 
-  /**
-   * Requested certificate not found.
-   */
+  /** Requested certificate not found. */
   NotFound
 }

@@ -30,7 +30,6 @@ import de.innocept.ocpp.model.basic.types.BootReasonEnumType;
 import de.innocept.ocpp.model.basic.types.ChargingStationType;
 import de.innocept.ocpp.model.validation.RequiredValidator;
 import de.innocept.ocpp.utilities.MoreObjects;
-
 import java.util.Objects;
 
 /** Sent by the Charging Station to the CSMS. */

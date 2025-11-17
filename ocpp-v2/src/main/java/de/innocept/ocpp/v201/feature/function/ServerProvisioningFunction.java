@@ -31,9 +31,6 @@ import de.innocept.ocpp.model.Request;
 import de.innocept.ocpp.v201.feature.*;
 import de.innocept.ocpp.v201.model.messages.*;
 import de.innocept.ocpp.v201.model.types.*;
-import eu.chargetime.ocpp.v201.feature.*;
-import eu.chargetime.ocpp.v201.model.messages.*;
-import eu.chargetime.ocpp.v201.model.types.*;
 import java.util.ArrayList;
 import java.util.UUID;
 

@@ -1,4 +1,4 @@
-package eu.chargetime.ocpp.test.base.json
+package de.innocept.ocpp.test.base.json
 
 import de.innocept.ocpp.test.FakeCentralSystem
 import de.innocept.ocpp.test.FakeChargePoint

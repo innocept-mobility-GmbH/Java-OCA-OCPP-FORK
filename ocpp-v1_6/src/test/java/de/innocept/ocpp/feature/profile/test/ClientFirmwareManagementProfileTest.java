@@ -33,14 +33,13 @@ import static org.mockito.ArgumentMatchers.eq;
 import static org.mockito.Mockito.times;
 import static org.mockito.Mockito.verify;
 
+import de.innocept.ocpp.feature.*;
 import de.innocept.ocpp.feature.Feature;
 import de.innocept.ocpp.feature.GetDiagnosticsFeature;
 import de.innocept.ocpp.feature.UpdateFirmwareFeature;
-import de.innocept.ocpp.model.firmware.*;
-import eu.chargetime.ocpp.feature.*;
 import de.innocept.ocpp.feature.profile.ClientFirmwareManagementEventHandler;
 import de.innocept.ocpp.feature.profile.ClientFirmwareManagementProfile;
-import eu.chargetime.ocpp.model.firmware.*;
+import de.innocept.ocpp.model.firmware.*;
 import java.time.ZonedDateTime;
 import java.util.UUID;
 import org.junit.Before;

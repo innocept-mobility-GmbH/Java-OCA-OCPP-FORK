@@ -30,8 +30,6 @@ import de.innocept.ocpp.feature.*;
 import de.innocept.ocpp.model.Confirmation;
 import de.innocept.ocpp.model.Request;
 import de.innocept.ocpp.model.firmware.*;
-import eu.chargetime.ocpp.feature.*;
-import eu.chargetime.ocpp.model.firmware.*;
 import java.util.HashSet;
 import java.util.UUID;
 

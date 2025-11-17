@@ -27,7 +27,6 @@ package de.innocept.ocpp;
 
 import de.innocept.ocpp.model.Confirmation;
 import de.innocept.ocpp.model.Request;
-
 import java.util.concurrent.CompletableFuture;
 
 public class RequestDispatcher implements IRequestDispactcher {

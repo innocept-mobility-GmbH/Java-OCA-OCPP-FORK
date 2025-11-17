@@ -1,10 +1,10 @@
 package core_features;
 
-import eu.chargetime.ocpp.IClientAPI;
-import eu.chargetime.ocpp.JSONClient;
-import eu.chargetime.ocpp.feature.profile.ClientCoreEventHandler;
-import eu.chargetime.ocpp.feature.profile.ClientCoreProfile;
-import eu.chargetime.ocpp.model.Request;
+import de.innocept.ocpp.IClientAPI;
+import de.innocept.ocpp.JSONClient;
+import de.innocept.ocpp.feature.profile.ClientCoreEventHandler;
+import de.innocept.ocpp.feature.profile.ClientCoreProfile;
+import de.innocept.ocpp.model.Request;
 
 /*
  * ChargeTime.eu - Java-OCA-OCPP

@@ -29,7 +29,6 @@ package de.innocept.ocpp.feature;
 import de.innocept.ocpp.feature.function.Function;
 import de.innocept.ocpp.model.Confirmation;
 import de.innocept.ocpp.model.Request;
-
 import java.util.UUID;
 
 public abstract class FunctionFeature implements Feature {

@@ -8,12 +8,12 @@ import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
 
 import de.innocept.ocpp.PropertyConstraintException;
-import de.innocept.ocpp.utilities.TestUtilities;
 import de.innocept.ocpp.model.core.AuthorizationStatus;
 import de.innocept.ocpp.model.core.IdTagInfo;
 import de.innocept.ocpp.model.localauthlist.AuthorizationData;
 import de.innocept.ocpp.model.localauthlist.SendLocalListRequest;
 import de.innocept.ocpp.model.localauthlist.UpdateType;
+import de.innocept.ocpp.utilities.TestUtilities;
 import org.junit.Before;
 import org.junit.Rule;
 import org.junit.Test;

@@ -26,7 +26,6 @@ package de.innocept.ocpp;
 */
 
 import de.innocept.ocpp.feature.Feature;
-
 import java.util.Optional;
 
 public interface IFeatureRepository {

@@ -1,10 +1,10 @@
 package core_features;
 
-import eu.chargetime.ocpp.JSONServer;
-import eu.chargetime.ocpp.ServerEvents;
-import eu.chargetime.ocpp.feature.profile.ServerCoreEventHandler;
-import eu.chargetime.ocpp.feature.profile.ServerCoreProfile;
-import eu.chargetime.ocpp.model.SessionInformation;
+import de.innocept.ocpp.JSONServer;
+import de.innocept.ocpp.ServerEvents;
+import de.innocept.ocpp.feature.profile.ServerCoreEventHandler;
+import de.innocept.ocpp.feature.profile.ServerCoreProfile;
+import de.innocept.ocpp.model.SessionInformation;
 
 import java.util.UUID;
 

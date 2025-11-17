@@ -1,4 +1,4 @@
-package eu.chargetime.ocpp.jsonserverimplementation;
+package de.innocept.ocpp.jsonserverimplementation;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

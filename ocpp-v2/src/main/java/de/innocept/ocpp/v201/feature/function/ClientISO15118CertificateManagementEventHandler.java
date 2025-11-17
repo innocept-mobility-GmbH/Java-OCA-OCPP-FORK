@@ -24,11 +24,11 @@
 
 package de.innocept.ocpp.v201.feature.function;
 
+import de.innocept.ocpp.v201.model.messages.*;
 import de.innocept.ocpp.v201.model.messages.DeleteCertificateRequest;
 import de.innocept.ocpp.v201.model.messages.DeleteCertificateResponse;
 import de.innocept.ocpp.v201.model.messages.GetInstalledCertificateIdsRequest;
 import de.innocept.ocpp.v201.model.messages.GetInstalledCertificateIdsResponse;
-import eu.chargetime.ocpp.v201.model.messages.*;
 
 /** Call back handler for client events of the ISO15118CertificateManagement functional block. */
 public interface ClientISO15118CertificateManagementEventHandler {

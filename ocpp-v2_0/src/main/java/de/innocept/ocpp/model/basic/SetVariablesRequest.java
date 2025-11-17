@@ -30,7 +30,6 @@ import de.innocept.ocpp.model.basic.types.SetVariableDataType;
 import de.innocept.ocpp.model.validation.RequiredValidator;
 import de.innocept.ocpp.model.validation.Validator;
 import de.innocept.ocpp.utilities.MoreObjects;
-
 import java.util.Arrays;
 import java.util.Objects;
 

@@ -29,7 +29,6 @@ package de.innocept.ocpp.model.securityext;
 
 import de.innocept.ocpp.model.Confirmation;
 import de.innocept.ocpp.utilities.MoreObjects;
-
 import java.util.Objects;
 
 public class SignedFirmwareStatusNotificationConfirmation extends Confirmation {
@@ -51,7 +50,6 @@ public class SignedFirmwareStatusNotificationConfirmation extends Confirmation {
 
   @Override
   public String toString() {
-    return MoreObjects.toStringHelper(this)
-      .add("isValid", validate()).toString();
+    return MoreObjects.toStringHelper(this).add("isValid", validate()).toString();
   }
 }

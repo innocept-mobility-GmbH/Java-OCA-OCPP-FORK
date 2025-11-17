@@ -31,7 +31,6 @@ SOFTWARE.
 
 import de.innocept.ocpp.model.Validatable;
 import de.innocept.ocpp.utilities.MoreObjects;
-
 import java.time.ZonedDateTime;
 import java.util.Objects;
 import javax.xml.bind.annotation.XmlElement;

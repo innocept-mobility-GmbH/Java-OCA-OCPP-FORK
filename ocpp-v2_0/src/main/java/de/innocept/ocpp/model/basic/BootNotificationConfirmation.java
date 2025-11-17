@@ -31,7 +31,6 @@ import de.innocept.ocpp.model.Confirmation;
 import de.innocept.ocpp.model.basic.types.RegistrationStatusEnumType;
 import de.innocept.ocpp.model.validation.RequiredValidator;
 import de.innocept.ocpp.utilities.MoreObjects;
-
 import java.time.ZonedDateTime;
 import java.util.Objects;
 

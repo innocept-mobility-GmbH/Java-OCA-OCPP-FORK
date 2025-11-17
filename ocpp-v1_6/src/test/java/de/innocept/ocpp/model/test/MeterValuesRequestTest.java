@@ -5,9 +5,9 @@ import static org.junit.Assert.assertThat;
 import static org.mockito.Mockito.*;
 
 import de.innocept.ocpp.PropertyConstraintException;
-import de.innocept.ocpp.utilities.TestUtilities;
 import de.innocept.ocpp.model.core.MeterValue;
 import de.innocept.ocpp.model.core.MeterValuesRequest;
+import de.innocept.ocpp.utilities.TestUtilities;
 import org.junit.Before;
 import org.junit.Rule;
 import org.junit.Test;

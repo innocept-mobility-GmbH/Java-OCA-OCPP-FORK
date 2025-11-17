@@ -4,7 +4,7 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
 
-    <groupId>eu.chargetime.ocpp</groupId>
+    <groupId>de.innocept.ocpp</groupId>
     <artifactId>ocpp-v2</artifactId>
     <version>1.2.0</version>
     <packaging>jar</packaging>
@@ -48,17 +48,17 @@
 
     <dependencies>
         <dependency>
-            <groupId>eu.chargetime.ocpp</groupId>
+            <groupId>de.innocept.ocpp</groupId>
             <artifactId>common</artifactId>
             <version>1.2.0</version>
         </dependency>
         <dependency>
-            <groupId>eu.chargetime.ocpp</groupId>
+            <groupId>de.innocept.ocpp</groupId>
             <artifactId>OCPP-J</artifactId>
             <version>1.2.0</version>
         </dependency>
         <dependency>
-            <groupId>eu.chargetime.ocpp</groupId>
+            <groupId>de.innocept.ocpp</groupId>
             <artifactId>v1_6</artifactId>
             <version>1.2.0</version>
         </dependency>

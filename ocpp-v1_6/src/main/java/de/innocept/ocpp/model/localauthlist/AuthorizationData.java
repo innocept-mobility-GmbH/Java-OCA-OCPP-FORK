@@ -29,10 +29,9 @@ package de.innocept.ocpp.model.localauthlist;
 
 import de.innocept.ocpp.PropertyConstraintException;
 import de.innocept.ocpp.model.Validatable;
+import de.innocept.ocpp.model.core.IdTagInfo;
 import de.innocept.ocpp.utilities.ModelUtil;
 import de.innocept.ocpp.utilities.MoreObjects;
-import de.innocept.ocpp.model.core.IdTagInfo;
-
 import java.util.Objects;
 
 public class AuthorizationData implements Validatable {

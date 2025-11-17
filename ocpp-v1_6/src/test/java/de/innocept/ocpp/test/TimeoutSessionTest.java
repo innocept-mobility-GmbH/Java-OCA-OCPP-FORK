@@ -5,8 +5,8 @@ import static org.mockito.Mockito.*;
 
 import de.innocept.ocpp.ISession;
 import de.innocept.ocpp.SessionEvents;
-import de.innocept.ocpp.utilities.TimeoutTimer;
 import de.innocept.ocpp.TimeoutSessionDecorator;
+import de.innocept.ocpp.utilities.TimeoutTimer;
 import org.junit.Before;
 import org.junit.Test;
 import org.junit.runner.RunWith;

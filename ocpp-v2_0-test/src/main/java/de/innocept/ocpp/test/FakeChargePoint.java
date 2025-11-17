@@ -26,7 +26,6 @@ package de.innocept.ocpp.test;
 */
 
 import de.innocept.ocpp.*;
-import eu.chargetime.ocpp.*;
 import de.innocept.ocpp.feature.Feature;
 import de.innocept.ocpp.model.Confirmation;
 import de.innocept.ocpp.model.Request;

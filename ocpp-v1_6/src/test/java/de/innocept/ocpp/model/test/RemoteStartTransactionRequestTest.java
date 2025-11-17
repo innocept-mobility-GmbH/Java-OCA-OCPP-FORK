@@ -9,9 +9,9 @@ import static org.mockito.Mockito.times;
 import static org.mockito.Mockito.verify;
 
 import de.innocept.ocpp.PropertyConstraintException;
-import de.innocept.ocpp.utilities.TestUtilities;
 import de.innocept.ocpp.model.core.ChargingProfile;
 import de.innocept.ocpp.model.core.RemoteStartTransactionRequest;
+import de.innocept.ocpp.utilities.TestUtilities;
 import org.junit.Before;
 import org.junit.Rule;
 import org.junit.Test;

@@ -27,10 +27,7 @@ package de.innocept.ocpp.model.basic.types;
 
 import de.innocept.ocpp.model.basic.SetVariablesConfirmation;
 
-/**
- * SetVariableStatusEnumType is used by {@link
- * SetVariablesConfirmation}
- */
+/** SetVariableStatusEnumType is used by {@link SetVariablesConfirmation} */
 public enum SetVariableStatusEnumType {
 
   /** Variable successfully set. */

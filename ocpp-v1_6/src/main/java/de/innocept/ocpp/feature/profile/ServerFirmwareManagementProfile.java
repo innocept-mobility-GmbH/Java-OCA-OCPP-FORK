@@ -29,7 +29,6 @@ package de.innocept.ocpp.feature.profile;
 import de.innocept.ocpp.feature.*;
 import de.innocept.ocpp.model.Confirmation;
 import de.innocept.ocpp.model.Request;
-import eu.chargetime.ocpp.feature.*;
 import de.innocept.ocpp.model.firmware.DiagnosticsStatusNotificationRequest;
 import de.innocept.ocpp.model.firmware.FirmwareStatusNotificationRequest;
 import de.innocept.ocpp.model.firmware.GetDiagnosticsRequest;

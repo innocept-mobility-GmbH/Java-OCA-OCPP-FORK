@@ -4,9 +4,9 @@ import static org.hamcrest.CoreMatchers.instanceOf;
 import static org.junit.Assert.assertThat;
 import static org.mockito.Mockito.*;
 
-import de.innocept.ocpp.model.Confirmation;
 import de.innocept.ocpp.feature.profile.ClientRemoteTriggerEventHandler;
 import de.innocept.ocpp.feature.profile.ClientRemoteTriggerProfile;
+import de.innocept.ocpp.model.Confirmation;
 import de.innocept.ocpp.model.remotetrigger.TriggerMessageConfirmation;
 import de.innocept.ocpp.model.remotetrigger.TriggerMessageRequest;
 import de.innocept.ocpp.model.remotetrigger.TriggerMessageRequestType;

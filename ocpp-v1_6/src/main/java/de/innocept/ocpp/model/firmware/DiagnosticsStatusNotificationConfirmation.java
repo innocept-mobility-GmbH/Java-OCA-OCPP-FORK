@@ -29,7 +29,6 @@ package de.innocept.ocpp.model.firmware;
 
 import de.innocept.ocpp.model.Confirmation;
 import de.innocept.ocpp.utilities.MoreObjects;
-
 import java.util.Objects;
 import javax.xml.bind.annotation.XmlRootElement;
 

@@ -28,7 +28,6 @@ package de.innocept.ocpp;
 import de.innocept.ocpp.feature.Feature;
 import de.innocept.ocpp.model.Confirmation;
 import de.innocept.ocpp.model.Request;
-
 import java.util.UUID;
 import java.util.concurrent.CompletionStage;
 
@@ -49,5 +48,5 @@ public interface IServerAPI {
       throws OccurenceConstraintException, UnsupportedFeatureException, NotConnectedException;
 
   boolean asyncCompleteRequest(UUID sessionIndex, String uniqueId, Confirmation confirmation)
-          throws NotConnectedException, UnsupportedFeatureException, OccurenceConstraintException;
+      throws NotConnectedException, UnsupportedFeatureException, OccurenceConstraintException;
 }

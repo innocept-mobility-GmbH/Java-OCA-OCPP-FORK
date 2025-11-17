@@ -23,7 +23,7 @@ See the project plan here:
 Maven
 =====
 
-Find the maven repo here: https://mvnrepository.com/artifact/eu.chargetime.ocpp
+Find the maven repo here: https://mvnrepository.com/artifact/de.innocept.ocpp
 
 License
 =======

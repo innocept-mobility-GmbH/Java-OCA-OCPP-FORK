@@ -30,7 +30,6 @@ import de.innocept.ocpp.model.validation.OCPP2PrimDatatypes;
 import de.innocept.ocpp.model.validation.Validator;
 import de.innocept.ocpp.model.validation.ValidatorBuilder;
 import de.innocept.ocpp.utilities.MoreObjects;
-
 import java.util.Objects;
 
 /** A physical or logical component. */

@@ -1,4 +1,4 @@
-package eu.chargetime.ocpp.jsonserverimplementation;
+package de.innocept.ocpp.jsonserverimplementation;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

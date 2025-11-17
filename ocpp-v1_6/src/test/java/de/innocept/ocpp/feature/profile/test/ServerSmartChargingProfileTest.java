@@ -4,12 +4,11 @@ import static org.hamcrest.CoreMatchers.instanceOf;
 import static org.hamcrest.CoreMatchers.is;
 import static org.junit.Assert.assertThat;
 
-import de.innocept.ocpp.feature.Feature;
 import de.innocept.ocpp.feature.ClearChargingProfileFeature;
+import de.innocept.ocpp.feature.Feature;
 import de.innocept.ocpp.feature.SetChargingProfileFeature;
 import de.innocept.ocpp.feature.profile.ServerSmartChargingProfile;
 import de.innocept.ocpp.model.core.*;
-import eu.chargetime.ocpp.model.core.*;
 import de.innocept.ocpp.model.smartcharging.ClearChargingProfileRequest;
 import de.innocept.ocpp.model.smartcharging.SetChargingProfileRequest;
 import org.junit.Before;

@@ -2,10 +2,9 @@ package de.innocept.ocpp.model.smartcharging;
 
 import de.innocept.ocpp.PropertyConstraintException;
 import de.innocept.ocpp.model.RequestWithId;
-import de.innocept.ocpp.utilities.MoreObjects;
 import de.innocept.ocpp.model.core.ChargingProfile;
 import de.innocept.ocpp.model.core.ChargingProfilePurposeType;
-
+import de.innocept.ocpp.utilities.MoreObjects;
 import java.util.Objects;
 import javax.xml.bind.annotation.XmlElement;
 import javax.xml.bind.annotation.XmlRootElement;

@@ -29,7 +29,6 @@ SOFTWARE.
 
 import de.innocept.ocpp.model.RequestWithId;
 import de.innocept.ocpp.utilities.MoreObjects;
-
 import java.util.Objects;
 import javax.xml.bind.annotation.XmlRootElement;
 

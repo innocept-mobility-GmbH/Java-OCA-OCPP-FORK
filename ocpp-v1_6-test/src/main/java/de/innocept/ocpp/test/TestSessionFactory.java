@@ -26,7 +26,6 @@ package de.innocept.ocpp.test;
 */
 
 import de.innocept.ocpp.*;
-import eu.chargetime.ocpp.*;
 
 public class TestSessionFactory implements ISessionFactory {
 

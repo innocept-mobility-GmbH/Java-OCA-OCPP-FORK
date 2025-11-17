@@ -24,9 +24,9 @@
 
 package de.innocept.ocpp.v201.feature.function;
 
+import de.innocept.ocpp.v201.model.messages.*;
 import de.innocept.ocpp.v201.model.messages.ReservationStatusUpdateRequest;
 import de.innocept.ocpp.v201.model.messages.ReservationStatusUpdateResponse;
-import eu.chargetime.ocpp.v201.model.messages.*;
 import java.util.UUID;
 
 /** Call back handler for server events of the Reservation functional block. */

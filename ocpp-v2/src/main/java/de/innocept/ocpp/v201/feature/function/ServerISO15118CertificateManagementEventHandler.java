@@ -24,11 +24,11 @@
 
 package de.innocept.ocpp.v201.feature.function;
 
+import de.innocept.ocpp.v201.model.messages.*;
 import de.innocept.ocpp.v201.model.messages.Get15118EVCertificateRequest;
 import de.innocept.ocpp.v201.model.messages.Get15118EVCertificateResponse;
 import de.innocept.ocpp.v201.model.messages.GetCertificateStatusRequest;
 import de.innocept.ocpp.v201.model.messages.GetCertificateStatusResponse;
-import eu.chargetime.ocpp.v201.model.messages.*;
 import java.util.UUID;
 
 /** Call back handler for server events of the ISO15118CertificateManagement functional block. */

@@ -30,8 +30,6 @@ SOFTWARE.
 import de.innocept.ocpp.feature.Feature;
 import de.innocept.ocpp.model.*;
 import de.innocept.ocpp.utilities.SugarUtil;
-import eu.chargetime.ocpp.model.*;
-
 import java.util.ArrayDeque;
 import javax.xml.soap.SOAPMessage;
 import org.slf4j.Logger;

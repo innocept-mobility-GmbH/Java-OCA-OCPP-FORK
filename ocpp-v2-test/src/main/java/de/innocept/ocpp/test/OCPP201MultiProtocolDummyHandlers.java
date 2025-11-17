@@ -26,7 +26,6 @@
 
 package de.innocept.ocpp.test;
 
-import de.innocept.ocpp.v201.model.types.RegistrationStatusEnum;
 import de.innocept.ocpp.v201.feature.function.ServerProvisioningEventHandler;
 import de.innocept.ocpp.v201.model.messages.BootNotificationRequest;
 import de.innocept.ocpp.v201.model.messages.BootNotificationResponse;
@@ -34,7 +33,7 @@ import de.innocept.ocpp.v201.model.messages.HeartbeatRequest;
 import de.innocept.ocpp.v201.model.messages.HeartbeatResponse;
 import de.innocept.ocpp.v201.model.messages.NotifyReportRequest;
 import de.innocept.ocpp.v201.model.messages.NotifyReportResponse;
-
+import de.innocept.ocpp.v201.model.types.RegistrationStatusEnum;
 import java.time.ZoneOffset;
 import java.time.ZonedDateTime;
 import java.util.UUID;

@@ -26,9 +26,9 @@ package de.innocept.ocpp.features.basic;
 */
 
 import de.innocept.ocpp.feature.Feature;
+import de.innocept.ocpp.features.basic.handlers.IClientSetVariablesRequestHandler;
 import de.innocept.ocpp.model.Confirmation;
 import de.innocept.ocpp.model.Request;
-import de.innocept.ocpp.features.basic.handlers.IClientSetVariablesRequestHandler;
 import de.innocept.ocpp.model.basic.SetVariablesConfirmation;
 import de.innocept.ocpp.model.basic.SetVariablesRequest;
 import java.util.UUID;

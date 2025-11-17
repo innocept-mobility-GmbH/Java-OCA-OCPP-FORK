@@ -27,10 +27,9 @@ package de.innocept.ocpp;
 
 import de.innocept.ocpp.model.Confirmation;
 import de.innocept.ocpp.model.Request;
-
 import java.util.concurrent.CompletableFuture;
 
 public interface PromiseFulfiller {
   void fulfill(
-          CompletableFuture<Confirmation> promise, SessionEvents eventHandler, Request request);
+      CompletableFuture<Confirmation> promise, SessionEvents eventHandler, Request request);
 }

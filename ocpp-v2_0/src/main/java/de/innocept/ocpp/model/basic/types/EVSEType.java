@@ -27,7 +27,6 @@ package de.innocept.ocpp.model.basic.types;
 
 import de.innocept.ocpp.model.Validatable;
 import de.innocept.ocpp.utilities.MoreObjects;
-
 import java.util.Objects;
 
 /** Electric Vehicle Supply Equipment */

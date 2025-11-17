@@ -32,10 +32,10 @@ import static org.mockito.ArgumentMatchers.eq;
 import static org.mockito.Mockito.times;
 import static org.mockito.Mockito.verify;
 
+import de.innocept.ocpp.feature.*;
 import de.innocept.ocpp.feature.DiagnosticsStatusNotificationFeature;
 import de.innocept.ocpp.feature.Feature;
 import de.innocept.ocpp.feature.FirmwareStatusNotificationFeature;
-import eu.chargetime.ocpp.feature.*;
 import de.innocept.ocpp.feature.profile.ServerFirmwareManagementEventHandler;
 import de.innocept.ocpp.feature.profile.ServerFirmwareManagementProfile;
 import de.innocept.ocpp.model.firmware.DiagnosticsStatus;

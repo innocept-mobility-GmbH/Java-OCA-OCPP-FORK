@@ -6,8 +6,8 @@ import static org.hamcrest.CoreMatchers.is;
 import static org.junit.Assert.assertThat;
 
 import de.innocept.ocpp.PropertyConstraintException;
-import de.innocept.ocpp.utilities.TestUtilities;
 import de.innocept.ocpp.model.core.GetConfigurationRequest;
+import de.innocept.ocpp.utilities.TestUtilities;
 import org.junit.Before;
 import org.junit.Rule;
 import org.junit.Test;
@@ -77,7 +77,9 @@ public class GetConfigurationRequestTest {
     thrownException.expectMessage(
         equalTo("Validation failed: [Exceeds limit of 50 chars]. Current Value: [51]"));
 
-    String[] aList = TestUtilities.aList(TestUtilities.aString(50), TestUtilities.aString(51), TestUtilities.aString(50));
+    String[] aList =
+        TestUtilities.aList(
+            TestUtilities.aString(50), TestUtilities.aString(51), TestUtilities.aString(50));
 
     request.setKey(aList);
   }
@@ -85,7 +87,9 @@ public class GetConfigurationRequestTest {
   @Test
   public void setKey_listWithStringLength50_keyIsSet() {
     // Given
-    String[] aList = TestUtilities.aList(TestUtilities.aString(50), TestUtilities.aString(50), TestUtilities.aString(50));
+    String[] aList =
+        TestUtilities.aList(
+            TestUtilities.aString(50), TestUtilities.aString(50), TestUtilities.aString(50));
 
     // When
     request.setKey(aList);

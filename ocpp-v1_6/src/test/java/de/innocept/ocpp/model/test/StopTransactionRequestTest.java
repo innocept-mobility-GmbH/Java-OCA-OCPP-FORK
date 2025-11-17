@@ -5,10 +5,10 @@ import static org.hamcrest.MatcherAssert.assertThat;
 import static org.mockito.Mockito.*;
 
 import de.innocept.ocpp.PropertyConstraintException;
-import de.innocept.ocpp.utilities.TestUtilities;
 import de.innocept.ocpp.model.core.MeterValue;
 import de.innocept.ocpp.model.core.Reason;
 import de.innocept.ocpp.model.core.StopTransactionRequest;
+import de.innocept.ocpp.utilities.TestUtilities;
 import java.time.ZonedDateTime;
 import org.junit.Assert;
 import org.junit.Before;
@@ -79,6 +79,7 @@ public class StopTransactionRequestTest {
     request.setIdTag(null);
     Assert.assertNull(request.getIdTag());
   }
+
   @Test
   public void setIdTag_nullGiven_passesValidation() {
     request.setMeterStop(2);

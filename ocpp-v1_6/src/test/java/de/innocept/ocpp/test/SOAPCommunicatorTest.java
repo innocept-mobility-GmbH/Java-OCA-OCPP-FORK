@@ -3,10 +3,10 @@ package de.innocept.ocpp.test;
 import static org.hamcrest.CoreMatchers.*;
 import static org.hamcrest.MatcherAssert.assertThat;
 
-import de.innocept.ocpp.Transmitter;
-import de.innocept.ocpp.model.TestModel;
 import de.innocept.ocpp.SOAPCommunicator;
+import de.innocept.ocpp.Transmitter;
 import de.innocept.ocpp.model.SOAPHostInfo;
+import de.innocept.ocpp.model.TestModel;
 import de.innocept.ocpp.model.core.BootNotificationConfirmation;
 import de.innocept.ocpp.model.core.BootNotificationRequest;
 import de.innocept.ocpp.model.core.RegistrationStatus;

@@ -24,11 +24,11 @@
 
 package de.innocept.ocpp.v201.feature.function;
 
+import de.innocept.ocpp.v201.model.messages.*;
 import de.innocept.ocpp.v201.model.messages.CancelReservationRequest;
 import de.innocept.ocpp.v201.model.messages.CancelReservationResponse;
 import de.innocept.ocpp.v201.model.messages.ReserveNowRequest;
 import de.innocept.ocpp.v201.model.messages.ReserveNowResponse;
-import eu.chargetime.ocpp.v201.model.messages.*;
 
 /** Call back handler for client events of the Reservation functional block. */
 public interface ClientReservationEventHandler {

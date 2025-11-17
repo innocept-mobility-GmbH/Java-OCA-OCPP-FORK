@@ -26,7 +26,6 @@ package de.innocept.ocpp.test;
 */
 
 import de.innocept.ocpp.*;
-import eu.chargetime.ocpp.*;
 import de.innocept.ocpp.feature.profile.Profile;
 import de.innocept.ocpp.feature.profile.ServerCoreProfile;
 import de.innocept.ocpp.model.Confirmation;
@@ -103,7 +102,8 @@ public class JSONTestServer implements IServerAPI {
   }
 
   @Override
-  public boolean asyncCompleteRequest(UUID sessionIndex, String uniqueId, Confirmation confirmation) throws NotConnectedException, UnsupportedFeatureException, OccurenceConstraintException {
+  public boolean asyncCompleteRequest(UUID sessionIndex, String uniqueId, Confirmation confirmation)
+      throws NotConnectedException, UnsupportedFeatureException, OccurenceConstraintException {
     return server.asyncCompleteRequest(sessionIndex, uniqueId, confirmation);
   }
 }

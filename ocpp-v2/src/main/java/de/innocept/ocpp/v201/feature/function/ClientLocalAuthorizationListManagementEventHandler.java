@@ -24,11 +24,11 @@
 
 package de.innocept.ocpp.v201.feature.function;
 
+import de.innocept.ocpp.v201.model.messages.*;
 import de.innocept.ocpp.v201.model.messages.GetLocalListVersionRequest;
 import de.innocept.ocpp.v201.model.messages.GetLocalListVersionResponse;
 import de.innocept.ocpp.v201.model.messages.SendLocalListRequest;
 import de.innocept.ocpp.v201.model.messages.SendLocalListResponse;
-import eu.chargetime.ocpp.v201.model.messages.*;
 
 /** Call back handler for client events of the LocalAuthorizationListManagement functional block. */
 public interface ClientLocalAuthorizationListManagementEventHandler {

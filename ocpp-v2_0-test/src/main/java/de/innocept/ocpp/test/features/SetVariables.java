@@ -32,7 +32,6 @@ import de.innocept.ocpp.features.basic.handlers.IClientSetVariablesRequestHandle
 import de.innocept.ocpp.model.basic.SetVariablesConfirmation;
 import de.innocept.ocpp.model.basic.SetVariablesRequest;
 import de.innocept.ocpp.model.basic.types.*;
-import eu.chargetime.ocpp.model.basic.types.*;
 
 public class SetVariables implements IClientSetVariablesRequestHandler {
   private SetVariablesFeature feature;

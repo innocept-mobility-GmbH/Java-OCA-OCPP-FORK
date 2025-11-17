@@ -1,7 +1,7 @@
-package eu.chargetime.ocpp.test.features
+package de.innocept.ocpp.test.features
 
 import de.innocept.ocpp.test.features.StatusNotification
-import eu.chargetime.ocpp.test.base.json.BaseSpec
+import de.innocept.ocpp.test.base.json.BaseSpec
 import spock.util.concurrent.PollingConditions
 
 class StatusNotificationSpec extends BaseSpec {

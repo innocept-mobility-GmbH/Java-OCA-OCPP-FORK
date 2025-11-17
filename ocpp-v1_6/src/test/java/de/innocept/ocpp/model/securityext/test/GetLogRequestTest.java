@@ -26,15 +26,15 @@ package de.innocept.ocpp.model.securityext.test;
    SOFTWARE.
 */
 
-import de.innocept.ocpp.model.securityext.GetLogRequest;
-import de.innocept.ocpp.model.securityext.types.LogEnumType;
-import de.innocept.ocpp.model.securityext.types.LogParametersType;
-import org.junit.Test;
-
 import static org.junit.Assert.assertFalse;
 import static org.junit.Assert.assertTrue;
 import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.when;
+
+import de.innocept.ocpp.model.securityext.GetLogRequest;
+import de.innocept.ocpp.model.securityext.types.LogEnumType;
+import de.innocept.ocpp.model.securityext.types.LogParametersType;
+import org.junit.Test;
 
 public class GetLogRequestTest {
 

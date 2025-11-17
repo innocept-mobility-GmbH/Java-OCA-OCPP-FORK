@@ -27,12 +27,12 @@ package de.innocept.ocpp.feature.profile;
    SOFTWARE.
 */
 
+import de.innocept.ocpp.feature.CancelReservationFeature;
 import de.innocept.ocpp.feature.Feature;
 import de.innocept.ocpp.feature.ProfileFeature;
+import de.innocept.ocpp.feature.ReserveNowFeature;
 import de.innocept.ocpp.model.Confirmation;
 import de.innocept.ocpp.model.Request;
-import de.innocept.ocpp.feature.CancelReservationFeature;
-import de.innocept.ocpp.feature.ReserveNowFeature;
 import de.innocept.ocpp.model.reservation.CancelReservationRequest;
 import de.innocept.ocpp.model.reservation.ReserveNowRequest;
 import java.time.ZonedDateTime;

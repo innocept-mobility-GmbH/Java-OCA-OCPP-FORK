@@ -30,10 +30,10 @@ import static org.hamcrest.CoreMatchers.instanceOf;
 import static org.hamcrest.core.Is.is;
 import static org.junit.Assert.assertThat;
 
+import de.innocept.ocpp.feature.*;
 import de.innocept.ocpp.feature.CancelReservationFeature;
 import de.innocept.ocpp.feature.Feature;
 import de.innocept.ocpp.feature.ReserveNowFeature;
-import eu.chargetime.ocpp.feature.*;
 import de.innocept.ocpp.feature.profile.ServerReservationProfile;
 import org.hamcrest.core.Is;
 import org.junit.Before;

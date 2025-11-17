@@ -24,9 +24,9 @@
 
 package de.innocept.ocpp.v201.feature.function;
 
+import de.innocept.ocpp.v201.model.messages.*;
 import de.innocept.ocpp.v201.model.messages.DataTransferRequest;
 import de.innocept.ocpp.v201.model.messages.DataTransferResponse;
-import eu.chargetime.ocpp.v201.model.messages.*;
 
 /** Call back handler for client events of the DataTransfer functional block. */
 public interface ClientDataTransferEventHandler {

@@ -3,7 +3,6 @@ package de.innocept.ocpp.feature.profile;
 import de.innocept.ocpp.feature.*;
 import de.innocept.ocpp.model.Confirmation;
 import de.innocept.ocpp.model.Request;
-import eu.chargetime.ocpp.feature.*;
 import de.innocept.ocpp.model.core.ChargingProfile;
 import de.innocept.ocpp.model.smartcharging.ClearChargingProfileRequest;
 import de.innocept.ocpp.model.smartcharging.GetCompositeScheduleRequest;

@@ -31,7 +31,6 @@ package de.innocept.ocpp.model.localauthlist;
 import de.innocept.ocpp.PropertyConstraintException;
 import de.innocept.ocpp.model.Confirmation;
 import de.innocept.ocpp.utilities.MoreObjects;
-
 import java.util.Objects;
 
 public class GetLocalListVersionConfirmation extends Confirmation {

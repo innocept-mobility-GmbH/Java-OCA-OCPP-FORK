@@ -8,11 +8,9 @@ import static org.mockito.Mockito.times;
 import static org.mockito.Mockito.verify;
 
 import de.innocept.ocpp.feature.*;
-import de.innocept.ocpp.model.core.*;
-import eu.chargetime.ocpp.feature.*;
 import de.innocept.ocpp.feature.profile.ServerCoreEventHandler;
 import de.innocept.ocpp.feature.profile.ServerCoreProfile;
-import eu.chargetime.ocpp.model.core.*;
+import de.innocept.ocpp.model.core.*;
 import java.time.ZonedDateTime;
 import java.util.UUID;
 import org.junit.Before;

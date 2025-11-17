@@ -28,11 +28,11 @@ package de.innocept.ocpp.model.basic.types.test;
 import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.when;
 
+import de.innocept.ocpp.model.basic.types.*;
 import de.innocept.ocpp.model.basic.types.ComponentType;
 import de.innocept.ocpp.model.basic.types.GetVariableResultType;
 import de.innocept.ocpp.model.basic.types.GetVariableStatusEnumType;
 import de.innocept.ocpp.model.basic.types.VariableType;
-import eu.chargetime.ocpp.model.basic.types.*;
 import org.junit.Assert;
 import org.junit.Test;
 

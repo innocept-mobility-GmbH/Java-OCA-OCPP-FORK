@@ -4,7 +4,6 @@ import static org.mockito.ArgumentMatchers.anyString;
 import static org.mockito.Mockito.*;
 
 import de.innocept.ocpp.*;
-import eu.chargetime.ocpp.*;
 import de.innocept.ocpp.model.Confirmation;
 import de.innocept.ocpp.model.ConfirmationCompletedHandler;
 import de.innocept.ocpp.model.Message;

@@ -30,7 +30,6 @@ import de.innocept.ocpp.model.Confirmation;
 import de.innocept.ocpp.model.Request;
 import de.innocept.ocpp.wss.BaseWssSocketBuilder;
 import de.innocept.ocpp.wss.WssSocketBuilder;
-
 import java.io.IOException;
 import java.util.Collections;
 import java.util.UUID;
@@ -91,7 +90,7 @@ public class JSONClient implements IClientAPI {
    * @param configuration network configuration for a json client.
    */
   public JSONClient(
-          String identity, WssSocketBuilder wssSocketBuilder, JSONConfiguration configuration) {
+      String identity, WssSocketBuilder wssSocketBuilder, JSONConfiguration configuration) {
     this(identity, configuration);
     enableWSS(wssSocketBuilder);
   }
@@ -149,7 +148,8 @@ public class JSONClient implements IClientAPI {
   }
 
   @Override
-  public boolean asyncCompleteRequest(String uniqueId, Confirmation confirmation) throws UnsupportedFeatureException, OccurenceConstraintException {
+  public boolean asyncCompleteRequest(String uniqueId, Confirmation confirmation)
+      throws UnsupportedFeatureException, OccurenceConstraintException {
     return client.asyncCompleteRequest(uniqueId, confirmation);
   }
 

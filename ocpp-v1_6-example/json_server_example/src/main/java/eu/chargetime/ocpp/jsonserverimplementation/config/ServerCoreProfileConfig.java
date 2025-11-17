@@ -1,7 +1,7 @@
-package eu.chargetime.ocpp.jsonserverimplementation.config;
+package de.innocept.ocpp.jsonserverimplementation.config;
 
-import eu.chargetime.ocpp.feature.profile.ServerCoreEventHandler;
-import eu.chargetime.ocpp.feature.profile.ServerCoreProfile;
+import de.innocept.ocpp.feature.profile.ServerCoreEventHandler;
+import de.innocept.ocpp.feature.profile.ServerCoreProfile;
 import lombok.Getter;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.context.annotation.Bean;

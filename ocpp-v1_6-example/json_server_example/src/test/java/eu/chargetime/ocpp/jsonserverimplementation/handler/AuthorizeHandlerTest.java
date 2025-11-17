@@ -1,11 +1,11 @@
-package eu.chargetime.ocpp.jsonserverimplementation.handler;
+package de.innocept.ocpp.jsonserverimplementation.handler;
 
-import eu.chargetime.ocpp.feature.profile.ServerCoreEventHandler;
-import eu.chargetime.ocpp.jsonserverimplementation.config.TestServerCoreProfileConfig;
-import eu.chargetime.ocpp.jsonserverimplementation.config.TestServerEventConfig;
-import eu.chargetime.ocpp.model.core.AuthorizationStatus;
-import eu.chargetime.ocpp.model.core.AuthorizeConfirmation;
-import eu.chargetime.ocpp.model.core.AuthorizeRequest;
+import de.innocept.ocpp.feature.profile.ServerCoreEventHandler;
+import de.innocept.ocpp.jsonserverimplementation.config.TestServerCoreProfileConfig;
+import de.innocept.ocpp.jsonserverimplementation.config.TestServerEventConfig;
+import de.innocept.ocpp.model.core.AuthorizationStatus;
+import de.innocept.ocpp.model.core.AuthorizeConfirmation;
+import de.innocept.ocpp.model.core.AuthorizeRequest;
 import lombok.extern.slf4j.Slf4j;
 import org.junit.Test;
 import org.junit.runner.RunWith;

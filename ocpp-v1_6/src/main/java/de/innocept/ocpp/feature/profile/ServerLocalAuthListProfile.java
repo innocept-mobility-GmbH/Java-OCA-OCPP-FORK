@@ -27,13 +27,12 @@ package de.innocept.ocpp.feature.profile;
 */
 
 import de.innocept.ocpp.feature.Feature;
+import de.innocept.ocpp.feature.GetLocalListVersionFeature;
 import de.innocept.ocpp.feature.ProfileFeature;
+import de.innocept.ocpp.feature.SendLocalListFeature;
 import de.innocept.ocpp.model.Confirmation;
 import de.innocept.ocpp.model.Request;
-import de.innocept.ocpp.feature.GetLocalListVersionFeature;
-import de.innocept.ocpp.feature.SendLocalListFeature;
 import de.innocept.ocpp.model.localauthlist.*;
-import eu.chargetime.ocpp.model.localauthlist.*;
 import java.util.HashSet;
 import java.util.UUID;
 

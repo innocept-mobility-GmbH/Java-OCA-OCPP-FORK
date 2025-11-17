@@ -26,7 +26,6 @@ package de.innocept.ocpp;
 */
 
 import de.innocept.ocpp.model.Confirmation;
-
 import java.util.Optional;
 import java.util.concurrent.CompletableFuture;
 

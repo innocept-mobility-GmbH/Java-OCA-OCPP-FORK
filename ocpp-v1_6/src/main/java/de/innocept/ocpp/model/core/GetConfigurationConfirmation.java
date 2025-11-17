@@ -4,7 +4,6 @@ import de.innocept.ocpp.PropertyConstraintException;
 import de.innocept.ocpp.model.Confirmation;
 import de.innocept.ocpp.utilities.ModelUtil;
 import de.innocept.ocpp.utilities.MoreObjects;
-
 import java.util.Arrays;
 import java.util.Objects;
 import javax.xml.bind.annotation.XmlElement;

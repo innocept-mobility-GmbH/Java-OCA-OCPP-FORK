@@ -3,7 +3,6 @@ package de.innocept.ocpp;
 import de.innocept.ocpp.model.Request;
 import de.innocept.ocpp.utilities.MoreObjects;
 import de.innocept.ocpp.utilities.Stopwatch;
-
 import java.util.Map;
 import java.util.Optional;
 import java.util.UUID;

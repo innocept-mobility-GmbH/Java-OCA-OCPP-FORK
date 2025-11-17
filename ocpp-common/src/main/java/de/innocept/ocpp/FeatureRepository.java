@@ -30,7 +30,6 @@ import de.innocept.ocpp.feature.profile.Profile;
 import de.innocept.ocpp.model.Confirmation;
 import de.innocept.ocpp.model.Request;
 import de.innocept.ocpp.utilities.MoreObjects;
-
 import java.util.HashMap;
 import java.util.Map;
 import java.util.Optional;

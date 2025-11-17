@@ -1,8 +1,8 @@
-package eu.chargetime.ocpp.jsonserverimplementation.server;
+package de.innocept.ocpp.jsonserverimplementation.server;
 
-import eu.chargetime.ocpp.JSONServer;
-import eu.chargetime.ocpp.ServerEvents;
-import eu.chargetime.ocpp.jsonserverimplementation.config.ApplicationConfiguration;
+import de.innocept.ocpp.JSONServer;
+import de.innocept.ocpp.ServerEvents;
+import de.innocept.ocpp.jsonserverimplementation.config.ApplicationConfiguration;
 import lombok.AllArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.stereotype.Component;

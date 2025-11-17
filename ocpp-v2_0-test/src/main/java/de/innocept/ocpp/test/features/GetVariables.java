@@ -32,7 +32,6 @@ import de.innocept.ocpp.features.basic.handlers.IClientGetVariablesRequestHandle
 import de.innocept.ocpp.model.basic.GetVariablesConfirmation;
 import de.innocept.ocpp.model.basic.GetVariablesRequest;
 import de.innocept.ocpp.model.basic.types.*;
-import eu.chargetime.ocpp.model.basic.types.*;
 
 public class GetVariables implements IClientGetVariablesRequestHandler {
   private GetVariablesFeature feature;

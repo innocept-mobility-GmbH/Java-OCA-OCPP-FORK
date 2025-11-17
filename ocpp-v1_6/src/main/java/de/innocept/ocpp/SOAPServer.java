@@ -29,7 +29,6 @@ import de.innocept.ocpp.feature.profile.Profile;
 import de.innocept.ocpp.feature.profile.ServerCoreProfile;
 import de.innocept.ocpp.model.Confirmation;
 import de.innocept.ocpp.model.Request;
-
 import java.util.UUID;
 import java.util.concurrent.CompletionStage;
 
@@ -90,7 +89,8 @@ public class SOAPServer implements IServerAPI {
   }
 
   @Override
-  public boolean asyncCompleteRequest(UUID sessionIndex, String uniqueId, Confirmation confirmation) throws NotConnectedException, UnsupportedFeatureException, OccurenceConstraintException {
+  public boolean asyncCompleteRequest(UUID sessionIndex, String uniqueId, Confirmation confirmation)
+      throws NotConnectedException, UnsupportedFeatureException, OccurenceConstraintException {
     return server.asyncCompleteRequest(sessionIndex, uniqueId, confirmation);
   }
 }

@@ -29,7 +29,6 @@ import de.innocept.ocpp.feature.Feature;
 import de.innocept.ocpp.model.Confirmation;
 import de.innocept.ocpp.model.Request;
 import de.innocept.ocpp.model.SessionInformation;
-
 import java.util.Map;
 import java.util.Optional;
 import java.util.UUID;
@@ -58,9 +57,7 @@ public class Server {
    * @param listener injected listener.
    * @param promiseRepository injected promise repository.
    */
-  public Server(
-      Listener listener,
-      IPromiseRepository promiseRepository) {
+  public Server(Listener listener, IPromiseRepository promiseRepository) {
     this.listener = listener;
     this.promiseRepository = promiseRepository;
     this.sessions = new ConcurrentHashMap<>(INITIAL_SESSIONS_NUMBER);
@@ -82,7 +79,7 @@ public class Server {
 
           @Override
           public void authenticateSession(
-                  SessionInformation information, String username, byte[] password)
+              SessionInformation information, String username, byte[] password)
               throws AuthenticationException {
             serverEvents.authenticateSession(information, username, password);
           }
@@ -107,7 +104,8 @@ public class Server {
                   @Override
                   public Confirmation handleRequest(Request request)
                       throws UnsupportedFeatureException {
-                    Optional<Feature> featureOptional = session.getFeatureRepository().findFeature(request);
+                    Optional<Feature> featureOptional =
+                        session.getFeatureRepository().findFeature(request);
                     if (featureOptional.isPresent()) {
                       Optional<UUID> sessionIdOptional = getSessionID(session);
                       if (sessionIdOptional.isPresent()) {
@@ -117,7 +115,8 @@ public class Server {
                       } else {
                         logger.error(
                             "Unable to handle request ({}), the active session was not found for {}.",
-                            request, session.getSessionId());
+                            request,
+                            session.getSessionId());
                         throw new IllegalStateException("Active session not found");
                       }
                     } else {
@@ -126,7 +125,8 @@ public class Server {
                   }
 
                   @Override
-                  public boolean asyncCompleteRequest(String uniqueId, Confirmation confirmation) throws UnsupportedFeatureException, OccurenceConstraintException {
+                  public boolean asyncCompleteRequest(String uniqueId, Confirmation confirmation)
+                      throws UnsupportedFeatureException, OccurenceConstraintException {
                     return session.completePendingPromise(uniqueId, confirmation);
                   }
 
@@ -232,7 +232,8 @@ public class Server {
    * @return a boolean indicating if pending request was found.
    * @throws NotConnectedException Thrown if session with passed sessionIndex is not found
    */
-  public boolean asyncCompleteRequest(UUID sessionIndex, String uniqueId, Confirmation confirmation) throws NotConnectedException, UnsupportedFeatureException, OccurenceConstraintException {
+  public boolean asyncCompleteRequest(UUID sessionIndex, String uniqueId, Confirmation confirmation)
+      throws NotConnectedException, UnsupportedFeatureException, OccurenceConstraintException {
     ISession session = sessions.get(sessionIndex);
 
     if (session == null) {
@@ -244,7 +245,6 @@ public class Server {
 
     return session.completePendingPromise(uniqueId, confirmation);
   }
-
 
   public boolean isSessionOpen(UUID sessionIndex) {
     return sessions.containsKey(sessionIndex);

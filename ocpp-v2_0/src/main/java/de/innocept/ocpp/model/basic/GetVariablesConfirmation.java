@@ -29,7 +29,6 @@ package de.innocept.ocpp.model.basic;
 import de.innocept.ocpp.model.Confirmation;
 import de.innocept.ocpp.model.basic.types.GetVariableResultType;
 import de.innocept.ocpp.utilities.MoreObjects;
-
 import java.util.Arrays;
 import java.util.Objects;
 

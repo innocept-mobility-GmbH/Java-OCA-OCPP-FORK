@@ -6,13 +6,11 @@ import static org.junit.Assert.assertThat;
 import static org.mockito.Mockito.*;
 
 import de.innocept.ocpp.feature.*;
+import de.innocept.ocpp.feature.profile.ClientCoreEventHandler;
+import de.innocept.ocpp.feature.profile.ClientCoreProfile;
 import de.innocept.ocpp.model.Confirmation;
 import de.innocept.ocpp.model.Request;
 import de.innocept.ocpp.model.core.*;
-import eu.chargetime.ocpp.feature.*;
-import de.innocept.ocpp.feature.profile.ClientCoreEventHandler;
-import de.innocept.ocpp.feature.profile.ClientCoreProfile;
-import eu.chargetime.ocpp.model.core.*;
 import java.time.ZonedDateTime;
 import java.util.UUID;
 import org.junit.Before;

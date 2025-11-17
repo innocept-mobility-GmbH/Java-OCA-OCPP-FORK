@@ -26,14 +26,14 @@ package de.innocept.ocpp.model.securityext.test;
    SOFTWARE.
 */
 
-import de.innocept.ocpp.PropertyConstraintException;
-import de.innocept.ocpp.utilities.TestUtilities;
-import de.innocept.ocpp.model.securityext.GetLogConfirmation;
-import de.innocept.ocpp.model.securityext.types.LogStatusEnumType;
-import org.junit.Test;
-
 import static org.junit.Assert.assertFalse;
 import static org.junit.Assert.assertTrue;
+
+import de.innocept.ocpp.PropertyConstraintException;
+import de.innocept.ocpp.model.securityext.GetLogConfirmation;
+import de.innocept.ocpp.model.securityext.types.LogStatusEnumType;
+import de.innocept.ocpp.utilities.TestUtilities;
+import org.junit.Test;
 
 public class GetLogConfirmationTest {
 

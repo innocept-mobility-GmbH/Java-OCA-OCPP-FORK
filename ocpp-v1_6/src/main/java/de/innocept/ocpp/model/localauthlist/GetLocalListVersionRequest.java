@@ -28,7 +28,6 @@ package de.innocept.ocpp.model.localauthlist;
 
 import de.innocept.ocpp.model.RequestWithId;
 import de.innocept.ocpp.utilities.MoreObjects;
-
 import java.util.Objects;
 
 public class GetLocalListVersionRequest extends RequestWithId {

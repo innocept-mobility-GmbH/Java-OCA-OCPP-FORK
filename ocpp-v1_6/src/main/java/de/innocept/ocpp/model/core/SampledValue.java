@@ -30,7 +30,6 @@ import de.innocept.ocpp.PropertyConstraintException;
 import de.innocept.ocpp.model.Validatable;
 import de.innocept.ocpp.utilities.ModelUtil;
 import de.innocept.ocpp.utilities.MoreObjects;
-
 import java.util.Objects;
 import javax.xml.bind.annotation.XmlElement;
 import javax.xml.bind.annotation.XmlRootElement;

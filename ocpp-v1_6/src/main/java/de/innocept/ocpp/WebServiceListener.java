@@ -30,7 +30,6 @@ import de.innocept.ocpp.model.SOAPHostInfo;
 import de.innocept.ocpp.model.SessionInformation;
 import de.innocept.ocpp.utilities.TimeoutHandler;
 import de.innocept.ocpp.utilities.TimeoutTimer;
-
 import java.io.IOException;
 import java.net.InetSocketAddress;
 import java.util.HashMap;
@@ -42,7 +41,7 @@ import org.slf4j.LoggerFactory;
 public class WebServiceListener implements Listener {
   private static final Logger logger = LoggerFactory.getLogger(WebServiceListener.class);
   private static final String WSDL_CENTRAL_SYSTEM =
-          "de/innocept/ocpp/OCPP_CentralSystemService_1.6.wsdl";
+      "de/innocept/ocpp/OCPP_CentralSystemService_1.6.wsdl";
   private final ISessionFactory sessionFactory;
 
   private ListenerEvents events;

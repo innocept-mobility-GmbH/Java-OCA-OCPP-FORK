@@ -28,18 +28,18 @@ import de.innocept.ocpp.feature.FunctionFeature;
 import de.innocept.ocpp.feature.function.Function;
 import de.innocept.ocpp.model.Confirmation;
 import de.innocept.ocpp.model.Request;
+import de.innocept.ocpp.v201.feature.*;
 import de.innocept.ocpp.v201.feature.CertificateSignedFeature;
 import de.innocept.ocpp.v201.feature.InstallCertificateFeature;
 import de.innocept.ocpp.v201.feature.SecurityEventNotificationFeature;
 import de.innocept.ocpp.v201.feature.SignCertificateFeature;
+import de.innocept.ocpp.v201.model.messages.*;
 import de.innocept.ocpp.v201.model.messages.CertificateSignedRequest;
 import de.innocept.ocpp.v201.model.messages.InstallCertificateRequest;
 import de.innocept.ocpp.v201.model.messages.SecurityEventNotificationRequest;
 import de.innocept.ocpp.v201.model.messages.SignCertificateRequest;
+import de.innocept.ocpp.v201.model.types.*;
 import de.innocept.ocpp.v201.model.types.InstallCertificateUseEnum;
-import eu.chargetime.ocpp.v201.feature.*;
-import eu.chargetime.ocpp.v201.model.messages.*;
-import eu.chargetime.ocpp.v201.model.types.*;
 import java.util.ArrayList;
 import java.util.UUID;
 
@@ -95,7 +95,7 @@ public class ServerSecurityFunction implements Function {
    * @return an instance of {@link InstallCertificateRequest}
    */
   public InstallCertificateRequest createInstallCertificateRequest(
-          InstallCertificateUseEnum certificateType, String certificate) {
+      InstallCertificateUseEnum certificateType, String certificate) {
     return new InstallCertificateRequest(certificateType, certificate);
   }
 }

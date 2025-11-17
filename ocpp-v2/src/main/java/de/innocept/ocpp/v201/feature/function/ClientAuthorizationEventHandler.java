@@ -24,9 +24,9 @@
 
 package de.innocept.ocpp.v201.feature.function;
 
+import de.innocept.ocpp.v201.model.messages.*;
 import de.innocept.ocpp.v201.model.messages.ClearCacheRequest;
 import de.innocept.ocpp.v201.model.messages.ClearCacheResponse;
-import eu.chargetime.ocpp.v201.model.messages.*;
 
 /** Call back handler for client events of the Authorization functional block. */
 public interface ClientAuthorizationEventHandler {

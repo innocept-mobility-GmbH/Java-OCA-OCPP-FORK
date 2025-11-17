@@ -4,12 +4,11 @@ import static org.hamcrest.CoreMatchers.instanceOf;
 import static org.junit.Assert.assertThat;
 import static org.mockito.Mockito.*;
 
-import de.innocept.ocpp.model.Confirmation;
 import de.innocept.ocpp.feature.profile.ClientSmartChargingEventHandler;
 import de.innocept.ocpp.feature.profile.ClientSmartChargingProfile;
+import de.innocept.ocpp.model.Confirmation;
 import de.innocept.ocpp.model.core.ChargingProfile;
 import de.innocept.ocpp.model.smartcharging.*;
-import eu.chargetime.ocpp.model.smartcharging.*;
 import java.util.UUID;
 import org.junit.Before;
 import org.junit.Test;

@@ -26,14 +26,14 @@ package de.innocept.ocpp.model.securityext.test.types;
    SOFTWARE.
 */
 
-import de.innocept.ocpp.PropertyConstraintException;
-import de.innocept.ocpp.utilities.TestUtilities;
-import de.innocept.ocpp.model.securityext.types.CertificateHashDataType;
-import de.innocept.ocpp.model.securityext.types.HashAlgorithmEnumType;
-import org.junit.Test;
-
 import static org.junit.Assert.assertFalse;
 import static org.junit.Assert.assertTrue;
+
+import de.innocept.ocpp.PropertyConstraintException;
+import de.innocept.ocpp.model.securityext.types.CertificateHashDataType;
+import de.innocept.ocpp.model.securityext.types.HashAlgorithmEnumType;
+import de.innocept.ocpp.utilities.TestUtilities;
+import org.junit.Test;
 
 public class CertificateHashDataTypeTest {
 

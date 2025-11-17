@@ -30,11 +30,9 @@ import de.innocept.ocpp.model.Confirmation;
 import de.innocept.ocpp.model.Request;
 import de.innocept.ocpp.v201.feature.*;
 import de.innocept.ocpp.v201.model.messages.*;
+import de.innocept.ocpp.v201.model.types.*;
 import de.innocept.ocpp.v201.model.types.BootReasonEnum;
 import de.innocept.ocpp.v201.model.types.ChargingStation;
-import eu.chargetime.ocpp.v201.feature.*;
-import eu.chargetime.ocpp.v201.model.messages.*;
-import eu.chargetime.ocpp.v201.model.types.*;
 import java.time.ZonedDateTime;
 import java.util.ArrayList;
 import java.util.UUID;
@@ -90,7 +88,7 @@ public class ClientProvisioningFunction implements Function {
    * @return an instance of {@link BootNotificationRequest}
    */
   public BootNotificationRequest createBootNotificationRequest(
-          ChargingStation chargingStation, BootReasonEnum reason) {
+      ChargingStation chargingStation, BootReasonEnum reason) {
     return new BootNotificationRequest(chargingStation, reason);
   }
 

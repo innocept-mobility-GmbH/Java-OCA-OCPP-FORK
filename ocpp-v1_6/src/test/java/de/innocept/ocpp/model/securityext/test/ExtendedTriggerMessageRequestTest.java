@@ -26,13 +26,13 @@ package de.innocept.ocpp.model.securityext.test;
    SOFTWARE.
 */
 
+import static org.junit.Assert.assertFalse;
+import static org.junit.Assert.assertTrue;
+
 import de.innocept.ocpp.PropertyConstraintException;
 import de.innocept.ocpp.model.securityext.ExtendedTriggerMessageRequest;
 import de.innocept.ocpp.model.securityext.types.MessageTriggerEnumType;
 import org.junit.Test;
-
-import static org.junit.Assert.assertFalse;
-import static org.junit.Assert.assertTrue;
 
 public class ExtendedTriggerMessageRequestTest {
 

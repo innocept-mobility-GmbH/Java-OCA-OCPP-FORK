@@ -24,11 +24,11 @@
 
 package de.innocept.ocpp.v201.feature.function;
 
+import de.innocept.ocpp.v201.model.messages.*;
 import de.innocept.ocpp.v201.model.messages.FirmwareStatusNotificationRequest;
 import de.innocept.ocpp.v201.model.messages.FirmwareStatusNotificationResponse;
 import de.innocept.ocpp.v201.model.messages.PublishFirmwareStatusNotificationRequest;
 import de.innocept.ocpp.v201.model.messages.PublishFirmwareStatusNotificationResponse;
-import eu.chargetime.ocpp.v201.model.messages.*;
 import java.util.UUID;
 
 /** Call back handler for server events of the FirmwareManagement functional block. */

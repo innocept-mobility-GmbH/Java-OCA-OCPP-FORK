@@ -26,7 +26,6 @@ package de.innocept.ocpp.test;
  */
 
 import de.innocept.ocpp.*;
-import eu.chargetime.ocpp.*;
 import de.innocept.ocpp.feature.profile.ClientCoreProfile;
 import de.innocept.ocpp.feature.profile.Profile;
 import de.innocept.ocpp.model.Confirmation;
@@ -82,7 +81,8 @@ public class JSONTestClient implements IClientAPI {
   }
 
   @Override
-  public boolean asyncCompleteRequest(String uniqueId, Confirmation confirmation) throws UnsupportedFeatureException, OccurenceConstraintException {
+  public boolean asyncCompleteRequest(String uniqueId, Confirmation confirmation)
+      throws UnsupportedFeatureException, OccurenceConstraintException {
     return client.asyncCompleteRequest(uniqueId, confirmation);
   }
 

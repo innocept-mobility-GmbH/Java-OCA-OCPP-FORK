@@ -27,7 +27,6 @@ package de.innocept.ocpp;
 */
 
 import de.innocept.ocpp.wss.WssSocketBuilder;
-
 import java.io.IOException;
 import java.net.ConnectException;
 import java.net.Proxy;

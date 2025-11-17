@@ -6,8 +6,8 @@ import static org.hamcrest.CoreMatchers.is;
 import static org.junit.Assert.assertThat;
 
 import de.innocept.ocpp.PropertyConstraintException;
-import de.innocept.ocpp.utilities.TestUtilities;
 import de.innocept.ocpp.model.core.ChangeConfigurationRequest;
+import de.innocept.ocpp.utilities.TestUtilities;
 import org.junit.Before;
 import org.junit.Rule;
 import org.junit.Test;

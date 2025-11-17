@@ -1,12 +1,12 @@
-package eu.chargetime.ocpp.jsonserverimplementation.server;
+package de.innocept.ocpp.jsonserverimplementation.server;
 
-import eu.chargetime.ocpp.JSONServer;
-import eu.chargetime.ocpp.ServerEvents;
-import eu.chargetime.ocpp.feature.profile.ServerCoreProfile;
-import eu.chargetime.ocpp.jsonserverimplementation.config.ApplicationConfiguration;
-import eu.chargetime.ocpp.jsonserverimplementation.config.TestJsonServerConfig;
-import eu.chargetime.ocpp.jsonserverimplementation.config.TestServerCoreProfileConfig;
-import eu.chargetime.ocpp.jsonserverimplementation.config.TestServerEventConfig;
+import de.innocept.ocpp.JSONServer;
+import de.innocept.ocpp.ServerEvents;
+import de.innocept.ocpp.feature.profile.ServerCoreProfile;
+import de.innocept.ocpp.jsonserverimplementation.config.ApplicationConfiguration;
+import de.innocept.ocpp.jsonserverimplementation.config.TestJsonServerConfig;
+import de.innocept.ocpp.jsonserverimplementation.config.TestServerCoreProfileConfig;
+import de.innocept.ocpp.jsonserverimplementation.config.TestServerEventConfig;
 import lombok.extern.slf4j.Slf4j;
 import org.junit.Test;
 import org.junit.runner.RunWith;

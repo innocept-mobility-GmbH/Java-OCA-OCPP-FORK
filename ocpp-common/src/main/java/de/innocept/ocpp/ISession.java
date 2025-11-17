@@ -2,7 +2,6 @@ package de.innocept.ocpp;
 
 import de.innocept.ocpp.model.Confirmation;
 import de.innocept.ocpp.model.Request;
-
 import java.util.UUID;
 
 /*
@@ -43,7 +42,8 @@ public interface ISession {
 
   void sendRequest(String action, Request payload, String uuid);
 
-  boolean completePendingPromise(String id, Confirmation confirmation) throws UnsupportedFeatureException, OccurenceConstraintException;
+  boolean completePendingPromise(String id, Confirmation confirmation)
+      throws UnsupportedFeatureException, OccurenceConstraintException;
 
   void close();
 }

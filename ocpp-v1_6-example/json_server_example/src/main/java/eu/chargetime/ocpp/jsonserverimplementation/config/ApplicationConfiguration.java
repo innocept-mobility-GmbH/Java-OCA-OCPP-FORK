@@ -1,4 +1,4 @@
-package eu.chargetime.ocpp.jsonserverimplementation.config;
+package de.innocept.ocpp.jsonserverimplementation.config;
 
 import lombok.Getter;
 import org.springframework.beans.factory.annotation.Value;

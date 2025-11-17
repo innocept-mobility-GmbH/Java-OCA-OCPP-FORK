@@ -25,9 +25,9 @@ package de.innocept.ocpp.test;
    SOFTWARE.
 */
 
-import de.innocept.ocpp.JSONConfiguration;
 import de.innocept.ocpp.AuthenticationException;
 import de.innocept.ocpp.IServerAPI;
+import de.innocept.ocpp.JSONConfiguration;
 import de.innocept.ocpp.JSONServer;
 import de.innocept.ocpp.NotConnectedException;
 import de.innocept.ocpp.OccurenceConstraintException;
@@ -74,7 +74,8 @@ public class FakeCentralSystem {
           new ServerEvents() {
             @Override
             public void authenticateSession(
-                SessionInformation information, String username, byte[] password) throws AuthenticationException {}
+                SessionInformation information, String username, byte[] password)
+                throws AuthenticationException {}
 
             @Override
             public void newSession(UUID sessionIndex, SessionInformation information) {

@@ -1,13 +1,13 @@
-package eu.chargetime.ocpp.jsonclientimplementation.ocpphandler;
+package de.innocept.ocpp.jsonclientimplementation.ocpphandler;
 
-import eu.chargetime.ocpp.JSONClient;
-import eu.chargetime.ocpp.OccurenceConstraintException;
-import eu.chargetime.ocpp.UnsupportedFeatureException;
-import eu.chargetime.ocpp.feature.profile.ClientCoreProfile;
-import eu.chargetime.ocpp.jsonclientimplementation.config.ApiConfigurations;
-import eu.chargetime.ocpp.model.core.AuthorizationStatus;
-import eu.chargetime.ocpp.model.core.AuthorizeConfirmation;
-import eu.chargetime.ocpp.model.core.AuthorizeRequest;
+import de.innocept.ocpp.JSONClient;
+import de.innocept.ocpp.OccurenceConstraintException;
+import de.innocept.ocpp.UnsupportedFeatureException;
+import de.innocept.ocpp.feature.profile.ClientCoreProfile;
+import de.innocept.ocpp.jsonclientimplementation.config.ApiConfigurations;
+import de.innocept.ocpp.model.core.AuthorizationStatus;
+import de.innocept.ocpp.model.core.AuthorizeConfirmation;
+import de.innocept.ocpp.model.core.AuthorizeRequest;
 import lombok.extern.slf4j.Slf4j;
 import org.junit.Test;
 import org.junit.runner.RunWith;

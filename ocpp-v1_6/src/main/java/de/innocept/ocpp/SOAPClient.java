@@ -31,7 +31,6 @@ import de.innocept.ocpp.feature.profile.Profile;
 import de.innocept.ocpp.model.Confirmation;
 import de.innocept.ocpp.model.Request;
 import de.innocept.ocpp.model.SOAPHostInfo;
-
 import java.io.IOException;
 import java.net.InetSocketAddress;
 import java.net.URL;
@@ -47,7 +46,7 @@ import org.slf4j.LoggerFactory;
 public class SOAPClient implements IClientAPI {
   private static final Logger logger = LoggerFactory.getLogger(SOAPClient.class);
   private static final String WSDL_CHARGE_POINT =
-          "de/innocept/ocpp/OCPP_ChargePointService_1.6.wsdl";
+      "de/innocept/ocpp/OCPP_ChargePointService_1.6.wsdl";
 
   private Client client;
   private SOAPCommunicator communicator;
@@ -107,7 +106,8 @@ public class SOAPClient implements IClientAPI {
   }
 
   @Override
-  public boolean asyncCompleteRequest(String uniqueId, Confirmation confirmation) throws UnsupportedFeatureException, OccurenceConstraintException {
+  public boolean asyncCompleteRequest(String uniqueId, Confirmation confirmation)
+      throws UnsupportedFeatureException, OccurenceConstraintException {
     return client.asyncCompleteRequest(uniqueId, confirmation);
   }
 

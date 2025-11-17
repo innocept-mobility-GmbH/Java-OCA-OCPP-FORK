@@ -29,7 +29,6 @@ SOFTWARE.
 import de.innocept.ocpp.feature.Feature;
 import de.innocept.ocpp.model.Confirmation;
 import de.innocept.ocpp.model.Request;
-
 import java.util.Optional;
 import java.util.UUID;
 import java.util.concurrent.CompletableFuture;
@@ -55,9 +54,7 @@ public class Client {
    * @param promiseRepository Inject promise repository
    * @see Session
    */
-  public Client(
-      ISession session,
-      IPromiseRepository promiseRepository) {
+  public Client(ISession session, IPromiseRepository promiseRepository) {
     this.session = session;
     this.promiseRepository = promiseRepository;
   }
@@ -96,7 +93,8 @@ public class Client {
           }
 
           @Override
-          public boolean asyncCompleteRequest(String uniqueId, Confirmation confirmation) throws UnsupportedFeatureException, OccurenceConstraintException {
+          public boolean asyncCompleteRequest(String uniqueId, Confirmation confirmation)
+              throws UnsupportedFeatureException, OccurenceConstraintException {
             return session.completePendingPromise(uniqueId, confirmation);
           }
 
@@ -170,7 +168,8 @@ public class Client {
     return this.session.getSessionId();
   }
 
-  public boolean asyncCompleteRequest(String uniqueId, Confirmation confirmation) throws UnsupportedFeatureException, OccurenceConstraintException {
+  public boolean asyncCompleteRequest(String uniqueId, Confirmation confirmation)
+      throws UnsupportedFeatureException, OccurenceConstraintException {
     return session.completePendingPromise(uniqueId, confirmation);
   }
 }

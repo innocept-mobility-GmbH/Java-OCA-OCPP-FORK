@@ -1,7 +1,7 @@
-package eu.chargetime.ocpp.jsonserverimplementation.config;
+package de.innocept.ocpp.jsonserverimplementation.config;
 
-import eu.chargetime.ocpp.ServerEvents;
-import eu.chargetime.ocpp.model.SessionInformation;
+import de.innocept.ocpp.ServerEvents;
+import de.innocept.ocpp.model.SessionInformation;
 import lombok.Getter;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.boot.test.context.TestConfiguration;

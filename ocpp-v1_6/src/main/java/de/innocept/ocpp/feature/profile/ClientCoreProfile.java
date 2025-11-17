@@ -32,8 +32,6 @@ import de.innocept.ocpp.feature.*;
 import de.innocept.ocpp.model.Confirmation;
 import de.innocept.ocpp.model.Request;
 import de.innocept.ocpp.model.core.*;
-import eu.chargetime.ocpp.feature.*;
-import eu.chargetime.ocpp.model.core.*;
 import java.time.ZonedDateTime;
 import java.util.ArrayList;
 import java.util.UUID;

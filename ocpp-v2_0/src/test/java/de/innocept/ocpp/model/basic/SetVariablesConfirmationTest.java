@@ -29,8 +29,8 @@ import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.when;
 
 import de.innocept.ocpp.PropertyConstraintException;
-import de.innocept.ocpp.utilities.TestUtilities;
 import de.innocept.ocpp.model.basic.types.SetVariableResultType;
+import de.innocept.ocpp.utilities.TestUtilities;
 import org.junit.Assert;
 import org.junit.Test;
 

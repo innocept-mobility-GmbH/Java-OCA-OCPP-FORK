@@ -28,7 +28,6 @@ package de.innocept.ocpp.model.firmware;
 
 import de.innocept.ocpp.model.RequestWithId;
 import de.innocept.ocpp.utilities.MoreObjects;
-
 import java.time.ZonedDateTime;
 import java.util.Objects;
 import javax.xml.bind.annotation.XmlElement;

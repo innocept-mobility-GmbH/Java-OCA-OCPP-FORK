@@ -7,10 +7,10 @@ import static org.mockito.Mockito.*;
 import de.innocept.ocpp.JSONCommunicator;
 import de.innocept.ocpp.Transmitter;
 import de.innocept.ocpp.model.TestModel;
-import de.innocept.ocpp.utilities.TestUtilities;
 import de.innocept.ocpp.model.core.BootNotificationConfirmation;
 import de.innocept.ocpp.model.core.BootNotificationRequest;
 import de.innocept.ocpp.model.core.RegistrationStatus;
+import de.innocept.ocpp.utilities.TestUtilities;
 import java.time.Instant;
 import java.time.ZoneOffset;
 import java.time.ZonedDateTime;
@@ -233,7 +233,8 @@ public class JSONCommunicatorTest {
 
     // When
     TestModel model =
-        communicator.unpackPayload(String.format(payload, TestUtilities.join(",", anArray)), TestModel.class);
+        communicator.unpackPayload(
+            String.format(payload, TestUtilities.join(",", anArray)), TestModel.class);
 
     // Then
     assertThat(model.getArrayTest(), equalTo(anArray));

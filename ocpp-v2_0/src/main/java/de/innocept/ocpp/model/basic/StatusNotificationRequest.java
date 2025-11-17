@@ -29,7 +29,6 @@ import de.innocept.ocpp.model.RequestWithId;
 import de.innocept.ocpp.model.basic.types.ConnectorStatusEnumType;
 import de.innocept.ocpp.model.validation.RequiredValidator;
 import de.innocept.ocpp.utilities.MoreObjects;
-
 import java.time.ZonedDateTime;
 import java.util.Objects;
 

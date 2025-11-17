@@ -30,12 +30,9 @@ import de.innocept.ocpp.model.basic.SetVariablesConfirmation;
 import de.innocept.ocpp.model.validation.RequiredValidator;
 import de.innocept.ocpp.model.validation.Validator;
 import de.innocept.ocpp.utilities.MoreObjects;
-
 import java.util.Objects;
 
-/**
- * VariableAttributeType is used by {@link SetVariablesConfirmation}
- */
+/** VariableAttributeType is used by {@link SetVariablesConfirmation} */
 public class SetVariableResultType implements Validatable {
   private transient Validator<Object> requiredValidator = new RequiredValidator();
 

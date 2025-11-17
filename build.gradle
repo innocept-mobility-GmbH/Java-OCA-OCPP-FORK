@@ -14,8 +14,8 @@ buildscript {
 }
 
 allprojects {
-    group = 'eu.chargetime.ocpp'
-    version = '1.2'
+    group = 'de.innocept.ocpp'
+    version = '1.2s'
 }
 
 subprojects {

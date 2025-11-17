@@ -26,14 +26,14 @@ package de.innocept.ocpp.model.securityext.test;
    SOFTWARE.
 */
 
-import de.innocept.ocpp.model.securityext.DeleteCertificateRequest;
-import de.innocept.ocpp.model.securityext.types.CertificateHashDataType;
-import org.junit.Test;
-
 import static org.junit.Assert.assertFalse;
 import static org.junit.Assert.assertTrue;
 import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.when;
+
+import de.innocept.ocpp.model.securityext.DeleteCertificateRequest;
+import de.innocept.ocpp.model.securityext.types.CertificateHashDataType;
+import org.junit.Test;
 
 public class DeleteCertificateRequestTest {
 

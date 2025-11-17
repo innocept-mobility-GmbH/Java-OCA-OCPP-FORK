@@ -27,7 +27,6 @@ package de.innocept.ocpp;
 */
 
 import de.innocept.ocpp.model.Confirmation;
-
 import java.util.function.BiConsumer;
 
 class ConfirmationHandler implements BiConsumer<Confirmation, Throwable> {

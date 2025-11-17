@@ -26,9 +26,8 @@ package de.innocept.ocpp.model.basic;
 */
 
 import de.innocept.ocpp.model.RequestWithId;
-import de.innocept.ocpp.utilities.MoreObjects;
 import de.innocept.ocpp.model.basic.types.GetVariableDataType;
-
+import de.innocept.ocpp.utilities.MoreObjects;
 import java.util.Arrays;
 import java.util.Objects;
 

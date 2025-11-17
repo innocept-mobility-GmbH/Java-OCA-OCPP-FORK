@@ -25,7 +25,6 @@
 package de.innocept.ocpp.v201.feature.function;
 
 import de.innocept.ocpp.v201.model.messages.*;
-import eu.chargetime.ocpp.v201.model.messages.*;
 
 /** Call back handler for client events of the SmartCharging functional block. */
 public interface ClientSmartChargingEventHandler {

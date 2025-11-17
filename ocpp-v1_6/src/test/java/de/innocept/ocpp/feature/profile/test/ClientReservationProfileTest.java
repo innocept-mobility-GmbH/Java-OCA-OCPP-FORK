@@ -34,8 +34,8 @@ import static org.mockito.ArgumentMatchers.eq;
 import static org.mockito.Mockito.times;
 import static org.mockito.Mockito.verify;
 
-import de.innocept.ocpp.feature.Feature;
 import de.innocept.ocpp.feature.CancelReservationFeature;
+import de.innocept.ocpp.feature.Feature;
 import de.innocept.ocpp.feature.ReserveNowFeature;
 import de.innocept.ocpp.feature.profile.ClientReservationEventHandler;
 import de.innocept.ocpp.feature.profile.ClientReservationProfile;

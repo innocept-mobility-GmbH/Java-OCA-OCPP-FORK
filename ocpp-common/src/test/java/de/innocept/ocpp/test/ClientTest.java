@@ -31,7 +31,6 @@ import static org.junit.Assert.assertThat;
 import static org.mockito.Mockito.*;
 
 import de.innocept.ocpp.*;
-import eu.chargetime.ocpp.*;
 import de.innocept.ocpp.feature.Feature;
 import de.innocept.ocpp.model.Confirmation;
 import de.innocept.ocpp.model.Request;
@@ -114,7 +113,8 @@ public class ClientTest {
 
     // Then
     // TODO action and uuid should not be nullable
-    verify(session, times(1)).sendRequest(nullable(String.class), eq(request), nullable(String.class));
+    verify(session, times(1))
+        .sendRequest(nullable(String.class), eq(request), nullable(String.class));
   }
 
   @Test

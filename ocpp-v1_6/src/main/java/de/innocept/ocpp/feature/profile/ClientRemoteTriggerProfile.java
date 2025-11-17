@@ -2,9 +2,9 @@ package de.innocept.ocpp.feature.profile;
 
 import de.innocept.ocpp.feature.Feature;
 import de.innocept.ocpp.feature.ProfileFeature;
+import de.innocept.ocpp.feature.TriggerMessageFeature;
 import de.innocept.ocpp.model.Confirmation;
 import de.innocept.ocpp.model.Request;
-import de.innocept.ocpp.feature.TriggerMessageFeature;
 import de.innocept.ocpp.model.remotetrigger.TriggerMessageRequest;
 import java.util.ArrayList;
 import java.util.UUID;

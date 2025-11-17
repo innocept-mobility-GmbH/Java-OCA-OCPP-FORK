@@ -27,7 +27,6 @@ package de.innocept.ocpp;
 
 import de.innocept.ocpp.model.Confirmation;
 import de.innocept.ocpp.model.Request;
-
 import java.util.concurrent.CompletableFuture;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -37,7 +36,7 @@ public class SimplePromiseFulfiller implements PromiseFulfiller {
 
   @Override
   public void fulfill(
-          CompletableFuture<Confirmation> promise, SessionEvents eventHandler, Request request) {
+      CompletableFuture<Confirmation> promise, SessionEvents eventHandler, Request request) {
     try {
       Confirmation conf = eventHandler.handleRequest(request);
       // Confirmation may be null, in this case asynchronous execution is assumed

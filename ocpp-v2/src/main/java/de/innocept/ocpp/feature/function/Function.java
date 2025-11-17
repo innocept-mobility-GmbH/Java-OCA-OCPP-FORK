@@ -28,10 +28,9 @@ SOFTWARE.
 package de.innocept.ocpp.feature.function;
 
 import de.innocept.ocpp.feature.Feature;
+import de.innocept.ocpp.feature.FunctionFeature;
 import de.innocept.ocpp.model.Confirmation;
 import de.innocept.ocpp.model.Request;
-import de.innocept.ocpp.feature.FunctionFeature;
-
 import java.util.UUID;
 
 /** Interface used for Feature Profiles. */

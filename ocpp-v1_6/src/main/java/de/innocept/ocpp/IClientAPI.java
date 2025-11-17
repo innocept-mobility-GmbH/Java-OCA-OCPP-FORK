@@ -28,7 +28,6 @@ package de.innocept.ocpp;
 import de.innocept.ocpp.feature.profile.Profile;
 import de.innocept.ocpp.model.Confirmation;
 import de.innocept.ocpp.model.Request;
-
 import java.util.UUID;
 import java.util.concurrent.CompletionStage;
 
@@ -40,7 +39,8 @@ public interface IClientAPI {
   CompletionStage<Confirmation> send(Request request)
       throws OccurenceConstraintException, UnsupportedFeatureException;
 
-  boolean asyncCompleteRequest(String uniqueId, Confirmation confirmation) throws UnsupportedFeatureException, OccurenceConstraintException;
+  boolean asyncCompleteRequest(String uniqueId, Confirmation confirmation)
+      throws UnsupportedFeatureException, OccurenceConstraintException;
 
   void disconnect();
 

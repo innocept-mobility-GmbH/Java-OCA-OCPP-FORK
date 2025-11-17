@@ -10,9 +10,9 @@ import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
 
 import de.innocept.ocpp.PropertyConstraintException;
-import de.innocept.ocpp.utilities.TestUtilities;
 import de.innocept.ocpp.model.core.GetConfigurationConfirmation;
 import de.innocept.ocpp.model.core.KeyValueType;
+import de.innocept.ocpp.utilities.TestUtilities;
 import org.junit.Before;
 import org.junit.Rule;
 import org.junit.Test;
@@ -98,7 +98,9 @@ public class GetConfigurationConfirmationTest {
 
     defineExpectedException();
 
-    String[] aList = TestUtilities.aList(TestUtilities.aString(50), TestUtilities.aString(51), TestUtilities.aString(50));
+    String[] aList =
+        TestUtilities.aList(
+            TestUtilities.aString(50), TestUtilities.aString(51), TestUtilities.aString(50));
 
     confirmation.setUnknownKey(aList);
   }
@@ -106,7 +108,9 @@ public class GetConfigurationConfirmationTest {
   @Test
   public void setUnknownKey_aListWithMoreStringLength50_unknownKeyIsSet() {
     // Given
-    String[] aList = TestUtilities.aList(TestUtilities.aString(50), TestUtilities.aString(50), TestUtilities.aString(50));
+    String[] aList =
+        TestUtilities.aList(
+            TestUtilities.aString(50), TestUtilities.aString(50), TestUtilities.aString(50));
 
     // When
     confirmation.setUnknownKey(aList);

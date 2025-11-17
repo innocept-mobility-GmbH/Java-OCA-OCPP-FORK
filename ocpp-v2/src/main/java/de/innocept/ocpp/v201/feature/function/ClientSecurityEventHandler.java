@@ -24,11 +24,11 @@
 
 package de.innocept.ocpp.v201.feature.function;
 
+import de.innocept.ocpp.v201.model.messages.*;
 import de.innocept.ocpp.v201.model.messages.CertificateSignedRequest;
 import de.innocept.ocpp.v201.model.messages.CertificateSignedResponse;
 import de.innocept.ocpp.v201.model.messages.InstallCertificateRequest;
 import de.innocept.ocpp.v201.model.messages.InstallCertificateResponse;
-import eu.chargetime.ocpp.v201.model.messages.*;
 
 /** Call back handler for client events of the Security functional block. */
 public interface ClientSecurityEventHandler {

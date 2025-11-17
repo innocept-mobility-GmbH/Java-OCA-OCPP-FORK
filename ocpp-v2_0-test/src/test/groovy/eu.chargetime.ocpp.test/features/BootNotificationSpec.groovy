@@ -1,6 +1,6 @@
-package eu.chargetime.ocpp.test.features
+package de.innocept.ocpp.test.features
 
-import eu.chargetime.ocpp.test.base.json.BaseSpec
+import de.innocept.ocpp.test.base.json.BaseSpec
 import de.innocept.ocpp.test.features.BootNotification
 import spock.util.concurrent.PollingConditions
 

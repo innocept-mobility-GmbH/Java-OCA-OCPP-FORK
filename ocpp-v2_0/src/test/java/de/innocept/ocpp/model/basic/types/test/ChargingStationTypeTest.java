@@ -30,9 +30,9 @@ import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.verify;
 
 import de.innocept.ocpp.PropertyConstraintException;
-import de.innocept.ocpp.utilities.TestUtilities;
 import de.innocept.ocpp.model.basic.types.ChargingStationType;
 import de.innocept.ocpp.model.basic.types.ModemType;
+import de.innocept.ocpp.utilities.TestUtilities;
 import org.junit.Test;
 
 public class ChargingStationTypeTest {

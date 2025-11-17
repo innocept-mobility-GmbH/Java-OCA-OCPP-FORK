@@ -7,7 +7,6 @@ import static org.mockito.Mockito.when;
 
 import de.innocept.ocpp.PropertyConstraintException;
 import de.innocept.ocpp.model.core.*;
-import eu.chargetime.ocpp.model.core.*;
 import java.time.ZonedDateTime;
 import org.junit.Before;
 import org.junit.Rule;

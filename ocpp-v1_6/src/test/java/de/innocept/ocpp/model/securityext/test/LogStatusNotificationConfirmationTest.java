@@ -26,10 +26,10 @@ package de.innocept.ocpp.model.securityext.test;
    SOFTWARE.
 */
 
+import static org.junit.Assert.assertTrue;
+
 import de.innocept.ocpp.model.securityext.LogStatusNotificationConfirmation;
 import org.junit.Test;
-
-import static org.junit.Assert.assertTrue;
 
 public class LogStatusNotificationConfirmationTest {
 
@@ -44,5 +44,4 @@ public class LogStatusNotificationConfirmationTest {
     // Then
     assertTrue(actual);
   }
-
 }
