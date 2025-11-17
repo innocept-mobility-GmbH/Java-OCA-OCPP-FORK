@@ -33,5 +33,6 @@ public enum TriggerMessageRequestType {
   FirmwareStatusNotification,
   Heartbeat,
   MeterValues,
-  StatusNotification
+  StatusNotification,
+  DataTransfer_wallbe_evccRegister
 }
