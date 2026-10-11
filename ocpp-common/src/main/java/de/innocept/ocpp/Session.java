@@ -131,7 +131,7 @@ public class Session implements ISession {
     if (requestOptional.isPresent()) {
       Optional<Feature> featureOptional = featureRepository.findFeature(requestOptional.get());
       if (featureOptional.isPresent()) {
-        return Optional.of(featureOptional.get().getConfirmationType());
+        return Optional.ofNullable(featureOptional.get().getConfirmationType());
       } else {
         logger.debug("Feature for request with id: {} not found in session: {}", uniqueId, this);
         throw new UnsupportedFeatureException(
@@ -174,6 +174,15 @@ public class Session implements ISession {
         "An internal error occurred and the receiver was not able to process the requested Action successfully";
     private static final String UNABLE_TO_PROCESS = "Unable to process action";
 
+    private void sendConfirmationError(
+        String id, String action, String errorCode, String description) {
+      if (isOcpp21()) {
+        communicator.sendCallResultError(id, action, errorCode, description);
+      } else {
+        communicator.sendCallError(id, action, errorCode, description);
+      }
+    }
+
     @Override
     public void onCallResult(String id, String action, Object payload) {
       try {
@@ -185,7 +194,7 @@ public class Session implements ISession {
           if (confirmation.validate()) {
             events.handleConfirmation(id, confirmation);
           } else {
-            communicator.sendCallError(
+            sendConfirmationError(
                 id,
                 action,
                 isLegacyRPC() ? "OccurenceConstraintViolation" : "OccurrenceConstraintViolation",
@@ -193,17 +202,17 @@ public class Session implements ISession {
           }
         } else {
           logger.warn(INTERNAL_ERROR);
-          communicator.sendCallError(id, action, "InternalError", INTERNAL_ERROR);
+          sendConfirmationError(id, action, "InternalError", INTERNAL_ERROR);
         }
       } catch (PropertyConstraintException ex) {
         logger.warn(ex.getMessage(), ex);
-        communicator.sendCallError(id, action, "TypeConstraintViolation", ex.getMessage());
+        sendConfirmationError(id, action, "TypeConstraintViolation", ex.getMessage());
       } catch (UnsupportedFeatureException ex) {
         logger.warn(INTERNAL_ERROR, ex);
-        communicator.sendCallError(id, action, "InternalError", INTERNAL_ERROR);
+        sendConfirmationError(id, action, "InternalError", INTERNAL_ERROR);
       } catch (Exception ex) {
         logger.warn(UNABLE_TO_PROCESS, ex);
-        communicator.sendCallError(
+        sendConfirmationError(
             id,
             action,
             isLegacyRPC() ? "FormationViolation" : "FormatViolation",
@@ -214,7 +223,7 @@ public class Session implements ISession {
     @Override
     public synchronized void onCall(String id, String action, Object payload) {
       Optional<Feature> featureOptional = featureRepository.findFeature(action);
-      if (!featureOptional.isPresent()) {
+      if (!featureOptional.isPresent() || featureOptional.get().getConfirmationType() == null) {
         communicator.sendCallError(
             id, action, "NotImplemented", "Requested Action is not known by receiver");
       } else {
@@ -251,6 +260,44 @@ public class Session implements ISession {
     @Override
     public void onError(String id, String errorCode, String errorDescription, Object payload) {
       events.handleError(id, errorCode, errorDescription, payload);
+    }
+
+    @Override
+    public void onCallResultError(
+        String id, String errorCode, String errorDescription, Object payload) {
+      if (isOcpp21()) {
+        events.handleConfirmationError(id, errorCode, errorDescription, payload);
+      } else {
+        logger.warn("CALLRESULTERROR is not supported in {}", featureRepository.getProtocolVersion());
+      }
+    }
+
+    @Override
+    public void onSend(String id, String action, Object payload) {
+      if (!isOcpp21()) {
+        logger.warn("SEND is not supported in {}", featureRepository.getProtocolVersion());
+        return;
+      }
+      Optional<Feature> feature = featureRepository.findFeature(action);
+      if (!feature.isPresent() || feature.get().getConfirmationType() != null) {
+        logger.warn("Unsupported SEND action {}", action);
+        return;
+      }
+      try {
+        Request request = communicator.unpackPayload(payload, feature.get().getRequestType());
+        request.setOcppMessageId(id);
+        if (request.validate()) {
+          dispatcher.handleRequest(null, request);
+        } else {
+          logger.warn("Invalid SEND message {}", id);
+        }
+      } catch (Exception ex) {
+        logger.warn("Unable to process SEND action {}", action, ex);
+      }
+    }
+
+    private boolean isOcpp21() {
+      return ProtocolVersion.OCPP2_1 == featureRepository.getProtocolVersion();
     }
 
     @Override

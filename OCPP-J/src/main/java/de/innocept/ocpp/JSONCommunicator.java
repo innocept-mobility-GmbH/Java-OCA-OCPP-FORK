@@ -2,6 +2,8 @@ package de.innocept.ocpp;
 
 import com.google.gson.*;
 import de.innocept.ocpp.model.CallErrorMessage;
+import de.innocept.ocpp.model.CallResultErrorMessage;
+import de.innocept.ocpp.model.SendMessage;
 import de.innocept.ocpp.model.CallMessage;
 import de.innocept.ocpp.model.CallResultMessage;
 import de.innocept.ocpp.model.Exclude;
@@ -59,6 +61,8 @@ public class JSONCommunicator extends Communicator {
   private static final int INDEX_CALLERROR_DESCRIPTION = 3;
   private static final int INDEX_CALLERROR_PAYLOAD = 4;
 
+  private static final int TYPENUMBER_CALLRESULTERROR = 5;
+  private static final int TYPENUMBER_SEND = 6;
   private static final int INDEX_UNIQUEID = 1;
   private static final String CALL_FORMAT = "[2,\"%s\",\"%s\",%s]";
   private static final String CALLRESULT_FORMAT = "[3,\"%s\",%s]";
@@ -153,6 +157,28 @@ public class JSONCommunicator extends Communicator {
   }
 
   @Override
+  protected Object makeCallResultError(
+      String uniqueId, String action, String errorCode, String errorDescription) {
+    JsonArray message = new JsonArray();
+    message.add(5);
+    message.add(uniqueId);
+    message.add(errorCode);
+    message.add(errorDescription);
+    message.add(new JsonObject());
+    return message.toString();
+  }
+
+  @Override
+  protected Object makeSend(String uniqueId, String action, Object payload) {
+    JsonArray message = new JsonArray();
+    message.add(6);
+    message.add(uniqueId);
+    message.add(action);
+    message.add(new JsonParser().parse(payload.toString()));
+    return message.toString();
+  }
+
+  @Override
   protected Message parse(Object json) {
     Message message;
     JsonParser parser = new JsonParser();
@@ -175,6 +201,16 @@ public class JSONCommunicator extends Communicator {
         ((CallErrorMessage) message)
             .setErrorDescription(array.get(INDEX_CALLERROR_DESCRIPTION).getAsString());
         ((CallErrorMessage) message).setRawPayload(array.get(INDEX_CALLERROR_PAYLOAD).toString());
+      } else if (array.get(INDEX_MESSAGEID).getAsInt() == TYPENUMBER_CALLRESULTERROR) {
+        CallResultErrorMessage error = new CallResultErrorMessage();
+        error.setErrorCode(array.get(INDEX_CALLERROR_ERRORCODE).getAsString());
+        error.setErrorDescription(array.get(INDEX_CALLERROR_DESCRIPTION).getAsString());
+        error.setRawPayload(array.get(INDEX_CALLERROR_PAYLOAD).toString());
+        message = error;
+      } else if (array.get(INDEX_MESSAGEID).getAsInt() == TYPENUMBER_SEND) {
+        message = new SendMessage();
+        message.setAction(array.get(INDEX_CALL_ACTION).getAsString());
+        message.setPayload(array.get(INDEX_CALL_PAYLOAD).toString());
       } else {
         logger.error("Unknown message type of message: {}", json.toString());
         sendCallError(messageId, null, "MessageTypeNotSupported", null);

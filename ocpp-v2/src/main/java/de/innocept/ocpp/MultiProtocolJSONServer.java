@@ -52,6 +52,25 @@ public class MultiProtocolJSONServer implements IMultiProtocolServerAPI {
 
   private static final Logger logger = LoggerFactory.getLogger(MultiProtocolJSONServer.class);
 
+  /** Only an absent/empty header may fall back; explicit unknown versions stay rejected. */
+  private static final class LegacyNoSubprotocol extends Protocol {
+    LegacyNoSubprotocol() {
+      super("");
+    }
+
+    @Override
+    public boolean acceptProvidedProtocol(String header) {
+      if (header == null || header.trim().isEmpty()) return true;
+      logger.warn("WebSocket handshake rejected before authentication: unsupported subprotocol '{}'", header);
+      return false;
+    }
+
+    @Override
+    public IProtocol copyInstance() {
+      return new LegacyNoSubprotocol();
+    }
+  }
+
   private final MultiProtocolWebSocketListener listener;
   private final Server server;
   private final MultiProtocolFeatureRepository featureRepository;
@@ -70,6 +89,10 @@ public class MultiProtocolJSONServer implements IMultiProtocolServerAPI {
     List<IProtocol> protocols = new ArrayList<>(protocolVersions.size());
     for (ProtocolVersion protocolVersion : protocolVersions) {
       protocols.add(new Protocol(protocolVersion.getSubProtocolName()));
+    }
+    // Keep the legacy JSONServer compatibility for 1.6 clients omitting the header.
+    if (protocolVersions.contains(ProtocolVersion.OCPP1_6)) {
+      protocols.add(new LegacyNoSubprotocol());
     }
     Draft draft = new Draft_6455(Collections.emptyList(), protocols);
 

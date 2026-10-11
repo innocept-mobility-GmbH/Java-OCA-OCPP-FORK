@@ -54,13 +54,16 @@ public class MultiProtocolWebSocketListener implements Listener {
   private static final int DEFAULT_WEBSOCKET_WORKER_COUNT = 4;
   private static final int TIMEOUT_IN_MILLIS = 10000;
 
-  private static final int OCPPJ_CP_MIN_PASSWORD_LENGTH = 16;
-  private static final int OCPPJ_CP_MAX_PASSWORD_LENGTH = 20;
-
   private static final int OCPP2J_CP_MIN_PASSWORD_LENGTH = 16;
   private static final int OCPP2J_CP_MAX_PASSWORD_LENGTH = 40;
 
   private static final String HTTP_HEADER_PROXIED_ADDRESS = "X-Forwarded-For";
+
+  private static ProtocolVersion resolveProtocolVersion(String subProtocol) {
+    return subProtocol.isEmpty()
+        ? ProtocolVersion.OCPP1_6
+        : ProtocolVersion.fromSubProtocolName(subProtocol);
+  }
 
   private final MultiProtocolSessionFactory sessionFactory;
   private final List<Draft> drafts;
@@ -124,7 +127,7 @@ public class MultiProtocolWebSocketListener implements Listener {
 
             sockets.put(webSocket, receiver);
 
-            ProtocolVersion protocolVersion = ProtocolVersion.fromSubProtocolName(protocol);
+            ProtocolVersion protocolVersion = resolveProtocolVersion(protocol);
             String proxiedAddress = clientHandshake.getFieldValue(HTTP_HEADER_PROXIED_ADDRESS);
 
             logger.debug(
@@ -152,7 +155,7 @@ public class MultiProtocolWebSocketListener implements Listener {
             ProtocolVersion protocolVersion;
             if (draft instanceof Draft_6455) {
               String protocol = ((Draft_6455) draft).getProtocol().toString();
-              protocolVersion = ProtocolVersion.fromSubProtocolName(protocol);
+              protocolVersion = resolveProtocolVersion(protocol);
             } else {
               protocolVersion = null;
             }
@@ -184,18 +187,9 @@ public class MultiProtocolWebSocketListener implements Listener {
                   }
                 }
               }
-              if (protocolVersion == null || protocolVersion == ProtocolVersion.OCPP1_6) {
-                if (password == null
-                    || password.length
-                        < configuration.getParameter(
-                            JSONConfiguration.OCPPJ_CP_MIN_PASSWORD_LENGTH,
-                            OCPPJ_CP_MIN_PASSWORD_LENGTH)
-                    || password.length
-                        > configuration.getParameter(
-                            JSONConfiguration.OCPPJ_CP_MAX_PASSWORD_LENGTH,
-                            OCPPJ_CP_MAX_PASSWORD_LENGTH))
-                  throw new InvalidDataException(401, "Invalid password length");
-              } else {
+              // The fork delegates legacy password policy to application authentication.
+              // Preserve that behavior when 1.6 is served by the multi-protocol listener.
+              if (protocolVersion != null && protocolVersion != ProtocolVersion.OCPP1_6) {
                 if (password == null
                     || password.length
                         < configuration.getParameter(
@@ -204,16 +198,23 @@ public class MultiProtocolWebSocketListener implements Listener {
                     || password.length
                         > configuration.getParameter(
                             JSONConfiguration.OCPP2J_CP_MAX_PASSWORD_LENGTH,
-                            OCPP2J_CP_MAX_PASSWORD_LENGTH))
+                            OCPP2J_CP_MAX_PASSWORD_LENGTH)) {
+                  logger.warn(
+                      "WebSocket authentication rejected before application authentication: invalid password length for {} ({} bytes)",
+                      protocolVersion, password == null ? 0 : password.length);
                   throw new InvalidDataException(401, "Invalid password length");
+                }
               }
             }
 
             try {
               handler.authenticateSession(information, username, password);
             } catch (AuthenticationException e) {
+              logger.warn("Application rejected WebSocket authentication for {}", protocolVersion);
               throw new InvalidDataException(e.getErrorCode(), e.getMessage());
             } catch (Exception e) {
+              logger.warn("Application rejected WebSocket authentication for {} ({})",
+                  protocolVersion, e.getClass().getSimpleName());
               throw new InvalidDataException(401, e.getMessage());
             }
             return super.onWebsocketHandshakeReceivedAsServer(webSocket, draft, clientHandshake);

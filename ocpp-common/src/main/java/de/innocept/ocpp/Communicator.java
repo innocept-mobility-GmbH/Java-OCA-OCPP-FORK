@@ -110,6 +110,34 @@ public abstract class Communicator {
    */
   protected abstract Message parse(Object message);
 
+  /** Transport-specific OCPP 2.1 confirmation error. Legacy transports do not use it. */
+  protected Object makeCallResultError(
+      String uniqueId, String action, String errorCode, String errorDescription) {
+    throw new UnsupportedOperationException("CALLRESULTERROR requires OCPP 2.1 JSON transport");
+  }
+
+  /** Transport-specific OCPP 2.1 message without a confirmation. */
+  protected Object makeSend(String uniqueId, String action, Object payload) {
+    throw new UnsupportedOperationException("SEND requires OCPP 2.1 JSON transport");
+  }
+
+  public void sendCallResultError(
+      String uniqueId, String action, String errorCode, String errorDescription) {
+    try {
+      radio.send(makeCallResultError(uniqueId, action, errorCode, errorDescription));
+    } catch (NotConnectedException ex) {
+      logger.warn("sendCallResultError() failed", ex);
+    }
+  }
+
+  public void sendSend(String uniqueId, String action, Request request) {
+    try {
+      radio.send(makeSend(uniqueId, action, packPayload(request)));
+    } catch (NotConnectedException ex) {
+      events.onError(uniqueId, "Not connected", "Unable to send message", request);
+    }
+  }
+
   /**
    * Handle required injections.
    *
@@ -309,6 +337,12 @@ public abstract class Communicator {
       }
       if (message instanceof CallResultMessage) {
         events.onCallResult(message.getId(), message.getAction(), message.getPayload());
+      } else if (message instanceof CallResultErrorMessage) {
+        CallResultErrorMessage call = (CallResultErrorMessage) message;
+        events.onCallResultError(
+            call.getId(), call.getErrorCode(), call.getErrorDescription(), call.getRawPayload());
+      } else if (message instanceof SendMessage) {
+        events.onSend(message.getId(), message.getAction(), message.getPayload());
       } else if (message instanceof CallErrorMessage) {
         failedFlag = true;
         CallErrorMessage call = (CallErrorMessage) message;

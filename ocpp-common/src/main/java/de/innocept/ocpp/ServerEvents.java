@@ -35,4 +35,8 @@ public interface ServerEvents {
   void newSession(UUID sessionIndex, SessionInformation information);
 
   void lostSession(UUID sessionIndex);
+
+  /** OCPP 2.1 error raised by the peer while processing our confirmation. */
+  default void confirmationError(
+      UUID sessionIndex, String uniqueId, String errorCode, String errorDescription, Object payload) {}
 }
