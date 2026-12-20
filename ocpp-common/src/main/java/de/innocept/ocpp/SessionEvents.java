@@ -69,6 +69,10 @@ public interface SessionEvents {
    */
   void handleError(String uniqueId, String errorCode, String errorDescription, Object payload);
 
+  /** OCPP 2.1 error raised by the peer while processing our confirmation. */
+  default void handleConfirmationError(
+      String uniqueId, String errorCode, String errorDescription, Object payload) {}
+
   /** Handle a closed connection. */
   void handleConnectionClosed();
 
