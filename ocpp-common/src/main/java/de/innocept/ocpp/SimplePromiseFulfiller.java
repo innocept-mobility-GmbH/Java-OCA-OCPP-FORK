@@ -40,12 +40,12 @@ public class SimplePromiseFulfiller implements PromiseFulfiller {
     try {
       Confirmation conf = eventHandler.handleRequest(request);
       // Confirmation may be null, in this case asynchronous execution is assumed
-      if (conf != null) {
+      if (conf != null && promise != null) {
         eventHandler.asyncCompleteRequest(request.getOcppMessageId(), conf);
       }
     } catch (Exception ex) {
       logger.warn("fulfillPromis() failed", ex);
-      promise.completeExceptionally(ex);
+      if (promise != null) promise.completeExceptionally(ex);
     }
   }
 }

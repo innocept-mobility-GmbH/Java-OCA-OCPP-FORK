@@ -147,6 +147,13 @@ public class Server {
                   }
 
                   @Override
+                  public void handleConfirmationError(
+                      String uniqueId, String errorCode, String errorDescription, Object payload) {
+                    serverEvents.confirmationError(
+                        session.getSessionId(), uniqueId, errorCode, errorDescription, payload);
+                  }
+
+                  @Override
                   public void handleConnectionClosed() {
                     Optional<UUID> sessionIdOptional = getSessionID(session);
                     if (sessionIdOptional.isPresent()) {

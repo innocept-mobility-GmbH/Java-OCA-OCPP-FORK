@@ -4,7 +4,7 @@
 
 allprojects {
     group = 'de.innocept.ocpp'
-    version = '1.2s'
+    version = '1.2s-ocpp21-SNAPSHOT'
 }
 
 subprojects {

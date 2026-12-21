@@ -66,6 +66,12 @@ public interface CommunicatorEvents {
    */
   void onError(String id, String errorCode, String errorDescription, Object payload);
 
+  /** OCPP 2.1 error raised while processing a confirmation. */
+  default void onCallResultError(String id, String errorCode, String errorDescription, Object payload) {}
+
+  /** OCPP 2.1 message that does not expect a confirmation. */
+  default void onSend(String id, String action, Object payload) {}
+
   /** The connection was disconnected. */
   void onDisconnected();
 
